@@ -59,6 +59,18 @@
           "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
         }
       }
+    },
+    "compute": {
+      "value": "Tesla AI5 chip (planned; announced as reserved for Optimus, not yet confirmed fitted)",
+      "status": "claimed",
+      "source": {
+        "url": "https://teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving",
+        "quote": "It’s going to Optimus. Cars will remain at AI4.",
+        "accessed": "2026-11-25",
+        "published": "2026-11-24",
+        "media_type": "article",
+        "publisher_type": "independent"
+      }
     }
   },
   "price_history": [
@@ -100,6 +112,49 @@
           "url": "https://en.wikipedia.org/wiki/Optimus_(robot)",
           "quote": "April 2026: Production lines being installed in Fremont; full-scale manufacturing targeted for 2027",
           "accessed": "2026-09-20"
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "event": "volume-estimate",
+        "detail": "Tesla's Q3 2026 shareholder letter says Optimus now comes off the high-volume Fremont line and calls these the first production-quality bots; no external customer delivery is evidenced.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://www.teslarati.com/tesla-optimus-hands-22-degrees-of-freedom-upgrade-2024/",
+          "quote": "“The bots coming off this line are the first production-quality bots that we have manufactured,” Tesla wrote in its third quarter shareholder letter",
+          "accessed": "2026-10-24",
+          "published": "2026-10-23",
+          "media_type": "article",
+          "publisher_type": "independent"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "event": "volume-estimate",
+        "detail": "At the 2026 shareholder meeting Musk says Tesla is starting to bring up the Fremont Optimus line, ultimately intended for a million units a year. A capacity goal, not produced or delivered units.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+          "quote": "We're starting to bring up the the the line in Fremont, uh which ultimately is intended to be a million units a year.",
+          "accessed": "2026-12-04",
+          "published": "2026-12-03",
+          "media_type": "article",
+          "publisher_type": "independent"
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "event": "volume-estimate",
+        "detail": "Tesla posts on X that the Fremont Optimus line is installed and commissioned, rated at 1M per year, with a 10M per year Texas factory in progress. A capacity claim, not produced or delivered units.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html",
+          "quote": "Optimus line at Fremont Factory is installed & commissioned (1M/year). Texas factory for 10M/year is in progress, too.",
+          "accessed": "2026-12-08",
+          "published": "2026-12-07"
         }
       }
     ]
@@ -148,6 +203,39 @@
       "source_url": "https://evwire.com/p/tesla-tsla-q1-2026-earnings-call-full-transcript",
       "source_name": "Tesla Q1 2026 earnings call transcript",
       "accessed": "2026-09-27",
+      "status": "open"
+    },
+    {
+      "id": "tesla-optimus-household-chores-2028",
+      "claim": "Optimus capable of household chores such as taking out the trash and putting away dishes (Musk, in about 12 to 18 months)",
+      "target": "2028-05",
+      "made_on": "2026-11-18",
+      "quote": "So, I think Optimus will be capable of doing the things you described in about 12 to 18 months.",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/musk-says-optimus-dishes-within-223752612.html",
+      "source_name": "Yahoo Finance (Musk at TomorrowX, 2026-11-18, per session transcript)",
+      "accessed": "2026-11-20",
+      "status": "open"
+    },
+    {
+      "id": "tesla-optimus-obtainable-2027",
+      "claim": "Optimus obtainable in about a year (Musk's answer to friends asking when they can have one)",
+      "target": "2027-12",
+      "made_on": "2026-12-03",
+      "quote": "And I'm like, \"Well, um, probably in about a year.\"",
+      "source_url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+      "source_name": "Yahoo Finance video transcript (Musk, Tesla 2026 annual shareholder meeting)",
+      "accessed": "2026-12-04",
+      "status": "open"
+    },
+    {
+      "id": "tesla-optimus-useful-at-scale-2027-q4",
+      "claim": "A very useful Optimus, made at scale, in roughly Q4 2027",
+      "target": "2027-Q4",
+      "made_on": "2026-12-03",
+      "quote": "a very useful robot and one that is made at scale in roughly Q4 of next year.",
+      "source_url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+      "source_name": "Humanoids Daily (Musk, Tesla 2026 annual shareholder meeting)",
+      "accessed": "2026-12-04",
       "status": "open"
     }
   ],
@@ -217,6 +305,21 @@
       "credit": "Photo: Benjamin Ceci, CC0"
     },
     {
+      "type": "photo",
+      "file": "media/tesla-optimus/optimus-stockholm-2024.jpg",
+      "caption": "Two Optimus display units in Stockholm, May 2024.",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:StockholmOptimus01.jpg",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "other",
+        "terms_url": "https://commons.wikimedia.org/wiki/File:StockholmOptimus01.jpg",
+        "note": "Released into the public domain by its author, Ulf Klingström (Commons user Ulkl), 2024-05-13, via Wikimedia Commons; the public-domain statement is on the linked file page. Resized for the web."
+      },
+      "credit": "Photo: Ulf Klingström, public domain"
+    },
+    {
       "type": "patent",
       "file": "media/tesla-optimus/optimus-hand-patent-wo2024073138.png",
       "caption": "Front view of Tesla's underactuated cable-driven robot hand, FIG. 2 from WO 2024/073138 A1.",
@@ -240,9 +343,16 @@
     "The teleoperation-shown capability documents the well-publicized fact that at least some We, Robot (Oct 2024) Optimus units were human-operated; this does not establish the current DOF or autonomy of any other demonstrated Optimus capability, which remain separately unsourced for autonomy.",
     "order_type is recorded as 'none' as of 2026-09-21: Musk's $30,000 figure (Q1 2026 earnings call) is a future price estimate, not a current cart/waitlist/preorder offer, and no tesla.com storefront or order page for Optimus was located.",
     "actuator_torque_nm, battery_wh, battery_swappable, charge_time_min, sdk, and warranty were left out of this update (2026-09-21): tesla.com/AI and Tesla's investor pages remained unreachable (HTTP 403), and secondary blogs repeating 2022 AI Day actuator numbers (20/110/180 Nm rotary reducers) could not be traced to a literal, directly quotable Tesla or Wikipedia passage during this pass.",
-    "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Optimus -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+    "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Optimus -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+    "Q3 2026 (accessed 2026-10-24): connect.ro (23 Oct 2026) paraphrases Musk on the Q3 call as saying external customer deliveries would start toward the end of 2027 ('Tesla va începe livrarea roboților umanoizi Optimus către clienți externi spre sfârșitul anului 2027'). This is a secondary paraphrase without a direct Musk quote, so no promise or delivery event was recorded; trace it to the call transcript before adding. Teslarati (2026-10-23) quotes Tesla's Q3 letter on production-quality bots; no customer delivery is evidenced.",
+    "2026-11-20: Musk's 12-18 month answer (TomorrowX, 2026-11-18) is a capability goal, not a ship date; target recorded as the upper bound (2028-05). The same article says Tesla still expects first outside deliveries around end of 2027 as its own paraphrase, without a Musk quote, so no delivery event or promise was recorded for that.",
+    "2026-11-25: Musk (X post, 2026-11-22, via Teslarati 2026-11-24) says the AI5 chip goes to Optimus while cars remain on AI4. Recorded as a claimed, planned compute platform; no source states which Optimus unit or version carries AI5 or when. JPMorgan's estimate of ~2,000 Optimus units/week (biggo, 2026-11-23) is an analyst projection, not a Tesla claim, and was not recorded.",
+    "Shareholder meeting 2026-12-03 (accessed 2026-12-04): the Yahoo Finance transcript (https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html) has Musk answering friends who ask when they can have an Optimus with 'probably in about a year'. Fakti (https://fakti.bg/en/technozone/1107532-musk-announces-new-timelines-for-robotaxis-optimus-humanoid-and-tesla-chips) instead writes 'Customers will probably be able to get Optimus in about a year'. Both kept; the transcript wording is used for the promise, whose target (2027-12) is derived from 'about a year'. No price, order channel or first delivery date was given, so order_type and price_history are unchanged.",
+    "AI5 timing (accessed 2026-12-05): 24/7 Wall St. via Yahoo Finance (https://finance.yahoo.com/technology/ai/articles/musk-says-tesla-ai5-chip-173457562.html) quotes Musk at the 2026-12-03 shareholder meeting: 'our AI5 chip, which hopefully reaches volume production in Q2 next year.' The article adds, as its own paraphrase of the Q3 call, that management expected AI5 in Optimus around April 2027. This is a hedged chip-production date, not evidence that any Optimus unit carries AI5, so the compute value is unchanged.",
+    "Record cleanup (2026-12-05): two duplicate promise entries added on 2026-12-04 were removed (a repeated id tesla-optimus-useful-at-scale-2027-q4, and tesla-optimus-available-to-musk-friends-2027, which repeats the 'about a year' statement already tracked as tesla-optimus-obtainable-2027).",
+    "Fremont line status (accessed 2026-12-08), both kept: Yahoo Finance (https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html, 2026-12-07) quotes a Tesla X post saying the line is 'installed & commissioned (1M/year)', while the 2026-12-03 shareholder-meeting entry has Musk saying Tesla is starting to bring up that line. The 2026-12-03 date of the new entry is the date of the linked X post (https://x.com/Tesla/status/2128604987131605373), derived from its post ID. Neither source gives an actual output figure."
   ],
-  "updated": "2026-09-21",
+  "updated": "2026-12-08",
   "simulation": {
     "review": {
       "status": "not_confirmed",

@@ -1,0 +1,42 @@
+{
+  "slug": "iono-workmate",
+  "name": "WORKMATE",
+  "manufacturer": {
+    "name": "IONO Robotics",
+    "country": "AT",
+    "url": "https://www.iono.tech"
+  },
+  "category": "industrial",
+  "announced": {
+    "date": "2026-05-26",
+    "source": {
+      "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+      "quote": "Yesterday, the Linz-based company publicly presented its humanoid robot “WORKMATE”",
+      "accessed": "2026-11-09",
+      "media_type": "article",
+      "publisher_type": "official"
+    }
+  },
+  "specs": {},
+  "price_history": [],
+  "delivery": {
+    "status": "announced-only",
+    "timeline": [
+      {
+        "date": "2026-05-26",
+        "event": "announced",
+        "detail": "IONO’s 27 May 2026 release dates WORKMATE’s first public presentation in Linz to the previous day, 26 May.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+          "quote": "Yesterday, the Linz-based company publicly presented its humanoid robot “WORKMATE”",
+          "accessed": "2026-11-09",
+          "media_type": "article",
+          "publisher_type": "official"
+        }
+      }
+    ]
+  },
+  "updated": "2026-11-09"
+}

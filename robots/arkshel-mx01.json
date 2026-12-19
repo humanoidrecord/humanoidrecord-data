@@ -1,0 +1,42 @@
+{
+  "slug": "arkshel-mx01",
+  "name": "MX01",
+  "manufacturer": {
+    "name": "Arkshel Robotics",
+    "country": "CN",
+    "url": "https://arkshel.com/en/"
+  },
+  "category": "research",
+  "announced": {
+    "date": "2026-07-17",
+    "source": {
+      "url": "https://arkshel.com/en/sys-nd/94.html",
+      "quote": "SHENZHEN, China, July 17, 2026",
+      "accessed": "2026-11-11",
+      "media_type": "article",
+      "publisher_type": "official"
+    }
+  },
+  "specs": {},
+  "price_history": [],
+  "delivery": {
+    "status": "announced-only",
+    "timeline": [
+      {
+        "date": "2026-07-17",
+        "event": "announced",
+        "detail": "The manufacturer unveiled MX01 testing footage. The announcement body is dated 17 July 2026, while the article header was published on 12 August 2026. This establishes a manufacturer announcement and prototype footage, not verified flight, autonomous capability, delivery or customer deployment.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://arkshel.com/en/sys-nd/94.html",
+          "quote": "unveiled testing footage of the Arkshel MX01",
+          "accessed": "2026-11-11",
+          "media_type": "article",
+          "publisher_type": "official"
+        }
+      }
+    ]
+  },
+  "updated": "2026-11-11"
+}

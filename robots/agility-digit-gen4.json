@@ -30,7 +30,48 @@
   "price_history": [],
   "delivery": {
     "status": "shipped",
-    "timeline": [],
+    "timeline": [
+      {
+        "date": "2026-10-26",
+        "event": "announced",
+        "detail": "GXO and Agility announce expanded deployment of Digit to GXO sites in North Carolina and Tennessee, with additional sites in 2027. This is an announcement, not receipt; the release does not name the Digit generation.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "sector": "logistics",
+        "source": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/gxo-agility-robotics-expand-partnership-110000952.html",
+          "quote": "Digit humanoid robots to expand to additional GXO sites in 2027, building on industry-first Robots-as-a-Service agreement",
+          "accessed": "2026-10-27",
+          "media_type": "article",
+          "publisher_type": "official",
+          "variant": "Digit (generation not stated in release)",
+          "published": "2026-10-26",
+          "review": {
+            "status": "supported",
+            "method": "text",
+            "checked": "2026-10-27",
+            "reason": "Joint release announces future expansion; no handover is established."
+          }
+        }
+      },
+      {
+        "date": "2026-11-11",
+        "event": "announced",
+        "detail": "Trasporto Europa reports GXO will add Digit 4 robots at two more warehouses (Statesville, Lebanon) starting early 2027. Announcement, not receipt.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "sector": "logistics",
+        "source": {
+          "url": "https://trasportoeuropa.it/notizie/logistica/gxo-estende-i-robot-umanoidi-a-due-magazzini",
+          "quote": "Le installazioni cominceranno all'inizio del 2027 con il modello Digit 4",
+          "accessed": "2026-11-12",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "variant": "Digit 4",
+          "published": "2026-11-11"
+        }
+      }
+    ],
     "evidence": [
       {
         "kind": "deployment",
@@ -88,6 +129,66 @@
             "method": "text",
             "checked": "2026-09-27",
             "reason": "Future-tense testing statement alone does not prove receipt or this record’s hardware generation."
+          }
+        }
+      },
+      {
+        "kind": "deployment",
+        "customer": "GXO / Flowery Branch",
+        "detail": "Joint GXO and Agility press release (GLOBE NEWSWIRE, 2026-10-26) reports Digit has moved more than 100,000 totes at GXO's Flowery Branch facility. The release does not name the Digit generation, the exact delivery date or the unit count.",
+        "source": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/gxo-agility-robotics-expand-partnership-110000952.html",
+          "quote": "Since then, Digit has moved more than 100,000 totes at the Flowery Branch facility",
+          "accessed": "2026-10-27",
+          "media_type": "article",
+          "publisher_type": "official",
+          "variant": "Digit (generation not stated in release)",
+          "published": "2026-10-26",
+          "review": {
+            "status": "supported",
+            "method": "text",
+            "checked": "2026-10-27",
+            "reason": "Joint release by customer and manufacturer supports operation at the named site; generation is not stated, so it is linked to Digit 4 only through the earlier Agility statement."
+          }
+        }
+      },
+      {
+        "kind": "deployment",
+        "customer": "Toyota Motor Manufacturing Canada",
+        "detail": "Agility names Toyota Motor Manufacturing Canada among the customer sites where Digit 4 has worked. No arrival date or unit count is given.",
+        "source": {
+          "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+          "quote": "Digit 4 has logged more than 65,000 hours of operational time and work across numerous customer sites in North America, including GXO, Schaeffler, Amazon, and Toyota Motor Manufacturing Canada",
+          "accessed": "2026-12-02",
+          "media_type": "article",
+          "publisher_type": "official",
+          "variant": "Digit 4",
+          "published": "2026-09-15",
+          "review": {
+            "status": "supported",
+            "method": "text",
+            "checked": "2026-12-02",
+            "reason": "Manufacturer names this customer for Digit 4; not independent verification, no delivery date or count."
+          }
+        }
+      },
+      {
+        "kind": "deployment",
+        "customer": "Toyota Motor Manufacturing Canada",
+        "detail": "The Globe and Mail reports that Agility announced in February 2026 that Toyota Motor Manufacturing Canada deployed seven Digit robots on its assembly line in Woodstock, Ontario. The article does not name the generation.",
+        "source": {
+          "url": "https://www.theglobeandmail.com/business/industry-news/property-report/article-humanoid-robots-make-debut-in-commercial-property-settings/",
+          "quote": "Toyota Motor Manufacturing Canada deployed seven of its Digit robots on its assembly line in Woodstock, Ont.",
+          "accessed": "2026-12-02",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "variant": "Digit (generation not stated in article)",
+          "published": "2026-12-01",
+          "review": {
+            "status": "supported",
+            "method": "text",
+            "checked": "2026-12-02",
+            "reason": "Press retelling of a manufacturer announcement; linked to Digit 4 only through Agility's separate statement."
           }
         }
       }
@@ -162,9 +263,12 @@
     "No directly sourced height, weight, payload, or battery specifications for Digit 4 were located during this build, so specs remain empty rather than borrowing Digit 5 figures. See agility-digit for the distinct Digit 5 generation and its claimed specifications.",
     "Digit is sold as Robots-as-a-Service, not a one-time purchase, so price_history is intentionally empty.",
     "Shipped status rests on GXO’s named operational Digit deployment, with Agility’s 15 September 2026 account explicitly identifying the GXO robots as Digit 4. Amazon’s 2023 future-tense testing announcement remains insufficient for customer receipt in that report; Ford 2020 is excluded from this generation. Exact delivery dates, unit counts, and independent variant verification remain unknown.",
-    "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures for this generation. No exact first-customer-delivery event or sector is asserted."
+    "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures for this generation. No exact first-customer-delivery event or sector is asserted.",
+    "Scan 2026-10-27: the joint GXO/Agility release (2026-10-26) does not state which Digit generation goes to the new North Carolina and Tennessee sites. A Humanoids Daily headline says 'Starting With Digit 4'; that page was not verified, so the expansion is recorded as an announcement without a generation.",
+    "Scan 2026-11-12: Trasporto Europa (secondary press) says the 2027 GXO expansion to Statesville and Lebanon starts with Digit 4, and that Digit at Flowery Branch has moved over 100,000 units (\"ne ha movimentati oltre 100mila\"). This fills the generation gap noted on 2026-10-27, but only via press, not the joint release.",
+    "Scan 2026-12-02: added Toyota Motor Manufacturing Canada deployment evidence. The count of seven comes from The Globe and Mail (2026-12-01), retelling Agility's February announcement without a generation; Agility's 15 September 2026 release names the site for Digit 4. No timeline event, since no exact date is established."
   ],
-  "updated": "2026-09-27",
+  "updated": "2026-12-02",
   "simulation": {
     "review": {
       "status": "not_confirmed",

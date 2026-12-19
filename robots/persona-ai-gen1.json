@@ -15,7 +15,41 @@
       "accessed": "2026-09-20"
     }
   },
-  "specs": {},
+  "specs": {
+    "height_cm": {
+      "value": 173,
+      "status": "claimed",
+      "source": {
+        "url": "https://persona.ai",
+        "quote": "TARGET HEIGHT 5'8\" 173 CM",
+        "accessed": "2026-12-05",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    },
+    "weight_kg": {
+      "value": 95,
+      "status": "claimed",
+      "source": {
+        "url": "https://persona.ai",
+        "quote": "TARGET WEIGHT 95 KG 209 LBS",
+        "accessed": "2026-12-05",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    },
+    "payload_kg": {
+      "value": 30,
+      "status": "claimed",
+      "source": {
+        "url": "https://persona.ai",
+        "quote": "TARGET PAYLOAD 30 KG 66 LBS",
+        "accessed": "2026-12-05",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    }
+  },
   "order_type": {
     "value": "quote",
     "status": "claimed",
@@ -127,9 +161,10 @@
     "A later RoboHorizon report (2025-12-31) describes a $42M pre-seed round for Persona AI's humanoid welding bot, which appears inconsistent with (or a follow-on close to) the $27M pre-seed reported in May 2025 by The Robot Report; both figures are recorded here as a discrepancy rather than resolved. See https://robohorizon.com/en-us/news/2025/12/persona-ai-unveils-humanoid-bot-with-42m-to-weld-in-shipyards/ (accessed 2026-09-20).",
     "No named-customer unit with an invoice, serial number, or independent unboxing was found; the HD Hyundai relationship is a signed deployment agreement/MOU with initial delivery 'expected' within 18 months of May 2025, not a completed shipment. delivery.status is set to 'demonstrated' on the strength of the on-site Houston welding-robot deployment (RobotAIGeek, Jul 2026), not 'shipped'.",
     "No public price has been found for Gen 1; Persona AI operates a robotics-as-a-service model without published unit pricing, so price_history is left empty.",
-    "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Gen 1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+    "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Gen 1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+    "Target specs (accessed 2026-12-05): persona.ai now publishes figures for 'The Persona AI Humanoid': 'TARGET HEIGHT 5'8\" 173 CM', 'TARGET WEIGHT 95 KG 209 LBS', 'TARGET PAYLOAD 30 KG 66 LBS' and 'TARGET REACH 1 M'. These are design targets, not measured values of a built unit, and the page does not use the name 'Gen 1'. This supersedes the earlier note that persona.ai publishes no numeric specs. Press figures differ (RobotAIGeek, Jul 2026: '175cm, 85kg'; other aggregators: 175 cm / 70 kg); all are kept on file. The same page shows an IP65 mark and operating limits of -20°C to 55°C."
   ],
-  "updated": "2026-09-30",
+  "updated": "2026-12-05",
   "simulation": {
     "review": {
       "status": "not_confirmed",

@@ -150,6 +150,19 @@
           "quote": "at least 1,000 Hexagon Robotics humanoids across its global production system by 2032",
           "accessed": "2026-09-21"
         }
+      },
+      {
+        "date": "2026-11-26",
+        "event": "preorders-open",
+        "detail": "Volvo Cars is deploying AEON humanoids at its Ghent (Belgium) plant for imitation-learning trials, targeting live production integration by mid-2027; this is a pilot/trial with a stated target, not a completed customer delivery.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "sector": "manufacturing",
+        "source": {
+          "url": "https://www.humanoidsdaily.com/news",
+          "quote": "Volvo Cars is deploying Hexagon Robotics’ wheeled AEON humanoid robots at its Belgian manufacturing facility for imitation-learning trials, targeting live production integration by mid-2027.",
+          "accessed": "2026-11-27"
+        }
       }
     ]
   },
@@ -170,9 +183,11 @@
     "Capabilities research (2026-09-20): secondary coverage (A3/automate.org, Mike Kalil) describes AEON generalizing from roughly 20 teleoperated demonstrations to autonomous operation via imitation learning, and lists pick-and-place, machine tending and inspection as target tasks. Both automate.org and robotics.hexagon.com returned HTTP 403 when fetched directly during this build, so no literal quote could be verified against the primary text within this session's timebox. The capabilities block is left empty rather than sourced to an unverified paraphrase; this should be revisited once those pages (or an accessible mirror) can be fetched.",
     "AEON is not sold publicly; Hexagon states it is deployed only through enterprise pilot partnerships (named: Schaeffler, Pilatus; BMW is cited by several secondary aggregator sites but was not confirmed on Hexagon's own pages during this build). No price has been published, so price_history is left empty rather than using the speculative ~$20,000 figure some aggregators cite.",
     "A November 2025 Hexagon press item (via Microsoft Ignite 2025 coverage) states AEON 'completed more than 1,600 missions without interruption' during pilot testing — evidence of extended demonstrated operation at partner sites, but not tied to a single uncut video or named unit delivery, so delivery.status is kept at 'claimed' rather than 'demonstrated' or 'shipped'.",
-    "walking_speed_kmh is converted from the manufacturer's stated 2.4 m/s (→ 8.64 km/h, rounded to 8.6 km/h)."
+    "walking_speed_kmh is converted from the manufacturer's stated 2.4 m/s (→ 8.64 km/h, rounded to 8.6 km/h).",
+    "Update 2026-11-27: Volvo Cars pilot at Ghent (Belgium) recorded as a pilot event from Humanoids Daily's news listing (literal quote verified). Hexagon's own release (robotics.hexagon.com/news/, 'Volvo Cars trains Hexagon Robotics’ humanoids for manufacturing', 2026-11-26) returned HTTP 403 to direct fetch, so no quote is taken from it. delivery.status stays 'claimed': trials and a mid-2027 production target are not a shipped delivery.",
+    "Update 2026-11-29: Motor16 (secondary, https://motor16.com/industria/volvo-robots-humanoides-gante, accessed 2026-11-29) reports the Volvo Ghent calendar as an expanded pilot in H1 2027 and real production use mid-2027: \"El piloto ampliado llega en el primer semestre de 2027 y el uso real en producción, a mediados de ese año.\" Same source gives payload 'hasta 10 kilos' (\"maneja cargas de hasta 10 kilos\"), which conflicts with the manufacturer's payload_kg spec (15 kg short-term, 8 kg constant carry, robotics.hexagon.com/product); both kept, manufacturer value left in specs, no silent choice. Height 1.65 m, weight 60 kg and ~2.4 m/s agree with existing specs."
   ],
-  "updated": "2026-09-21",
+  "updated": "2026-11-29",
   "simulation": {
     "review": {
       "status": "not_confirmed",

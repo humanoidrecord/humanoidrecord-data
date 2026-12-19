@@ -1,0 +1,69 @@
+{
+  "slug": "agibot-g2-max",
+  "name": "G2 Max",
+  "manufacturer": {
+    "name": "AgiBot (Zhiyuan Robotics)",
+    "country": "CN",
+    "url": "https://www.agibot.com"
+  },
+  "category": "industrial",
+  "announced": {
+    "date": "2026-10-29",
+    "source": {
+      "url": "https://www.agibot.com/article/231/detail/131.html",
+      "quote": "AGIBOT launched G2 Max",
+      "accessed": "2026-11-09",
+      "media_type": "article",
+      "publisher_type": "official"
+    }
+  },
+  "specs": {
+    "dof": {
+      "value": 21,
+      "status": "claimed",
+      "source": {
+        "url": "https://www.agibot.com/article/231/detail/131.html",
+        "quote": "21 degrees of freedom",
+        "accessed": "2026-11-09",
+        "media_type": "article",
+        "publisher_type": "official"
+      }
+    },
+    "payload_kg": {
+      "value": 40,
+      "status": "claimed",
+      "source": {
+        "url": "https://robotstart.info/article/2026/11/11/382619.html",
+        "quote": "映像内の表示によると、可搬重量は両腕で40kg、ピーク時で50kgである。",
+        "accessed": "2026-11-12",
+        "media_type": "article",
+        "publisher_type": "independent",
+        "published": "2026-11-11"
+      }
+    }
+  },
+  "price_history": [],
+  "delivery": {
+    "status": "announced-only",
+    "timeline": [
+      {
+        "date": "2026-10-29",
+        "event": "announced",
+        "detail": "AGIBOT launched the G2 Max industrial robot at Innovation Day 2026 in Shanghai.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://www.agibot.com/article/231/detail/131.html",
+          "quote": "AGIBOT launched G2 Max",
+          "accessed": "2026-11-09",
+          "media_type": "article",
+          "publisher_type": "official"
+        }
+      }
+    ]
+  },
+  "updated": "2026-11-12",
+  "notes": [
+    "Payload (2026-11-12 scan): robotstart.info reports from on-screen text in AGIBOT's video a dual-arm payload of 40 kg (50 kg peak); 40 kg recorded. The same article quotes on-screen text that the robot is 'already deployed on production lines' of major consumer-goods, e-commerce and food firms (大手の日用消費財、Eコマース、食品企業の生産ラインに既に導入されている); no customer is named, so no delivery is recorded."
+  ]
+}

@@ -232,5 +232,23 @@
       "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
     },
     "groups": []
-  }
+  },
+  "media": [
+    {
+      "type": "patent",
+      "file": "media/fourier-gr-2/usd1139706-fig1.png",
+      "caption": "FIG. 1 from Fourier's US design patent for a robot (Chinese priority 27 August 2024), matched to the GR-2 by date and form.",
+      "source": {
+        "url": "https://patents.google.com/patent/USD1139706S1/en",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "USPTO design patent",
+        "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+        "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference: the priority date falls a month before the GR-2 launch (September 2024) and the visor head and proportions match; Fourier's later design USD1,142,562 S (filed July 2025) fits the GR-3."
+      },
+      "patent_number": "USD1,139,706 S",
+      "credit": "USPTO / Shanghai Fourier Intelligence Co., Ltd."
+    }
+  ]
 }

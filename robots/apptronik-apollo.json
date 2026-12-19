@@ -90,6 +90,22 @@
           "accessed": "2026-09-20"
         },
         "sector": "automotive"
+      },
+      {
+        "date": "2026-11-12",
+        "event": "volume-estimate",
+        "detail": "GXO and Apptronik signed a letter of intent for a potential global rollout of up to 1,000 Apollo units over four years, conditional on meeting agreed productivity, safety and operational requirements; initial North American deployment under a Robotics-as-a-Service model would start in late 2027. A letter of intent is not a delivery.",
+        "quantity_min": null,
+        "quantity_max": 1000,
+        "source": {
+          "url": "https://dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years",
+          "quote": "The initial deployment of those robots in North America would start in late 2027",
+          "accessed": "2026-11-13",
+          "published": "2026-11-12",
+          "media_type": "article",
+          "publisher_type": "independent"
+        },
+        "sector": "logistics"
       }
     ],
     "evidence": [
@@ -141,9 +157,11 @@
     "Shipped bar: Mercedes-Benz’s 18 March 2025 report names Apollo at its Digital Factory Campus and describes on-site production-environment data collection on its own channel. This supports a named physical customer pilot of Apollo, while the hardware generation, exact handover date, sale, count, and scaled deployment remain unproven. The former media.mbusa.com URL returned 404; the cited Mercedes-Benz group page is accessible.",
     "The separate GXO/Apptronik relationship (gxo.com, Aug 2024) does not clear the same bar: GXO's own news page (https://gxo.com/news_article/shaping-supply-chains-with-humanoid-technology/) lists Apollo alongside Digit and 'Reflex' but describes GXO as still evaluating Apollo in a lab setting before any live-facility deployment, unlike Digit which GXO describes as already live -- so Apollo-at-GXO is not treated as a second shipped delivery here; the Mercedes-Benz pilot is what carries this record to shipped.",
     "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures; Apollo was offered through enterprise pilots. The Mercedes-Benz first-demo event retains its automotive sector; no dated delivery event is asserted.",
-    "locomotion left out (2026-09-21): this record covers the original 2023 Apollo generation, not the later modular Apollo 2 (which apptronik.com/apollo/apollo-2 explicitly offers as \"a bipedal configuration\" or \"a wheeled base\"). The Robot Report's 2023 unveil article and the Mercedes-Benz Digital Factory Campus Berlin-Marienfelde press release/MANUS glove coverage used for this record's shipped status do not state which mobility base was used on site. No literal quote pins the original Apollo or its Mercedes deployment to legs vs. wheels, so the field stays empty per the task's Apollo special case (use what the source says about the Mercedes deployment, else omit)."
+    "locomotion left out (2026-09-21): this record covers the original 2023 Apollo generation, not the later modular Apollo 2 (which apptronik.com/apollo/apollo-2 explicitly offers as \"a bipedal configuration\" or \"a wheeled base\"). The Robot Report's 2023 unveil article and the Mercedes-Benz Digital Factory Campus Berlin-Marienfelde press release/MANUS glove coverage used for this record's shipped status do not state which mobility base was used on site. No literal quote pins the original Apollo or its Mercedes deployment to legs vs. wheels, so the field stays empty per the task's Apollo special case (use what the source says about the Mercedes deployment, else omit).",
+    "GXO LOI (2026-11-12): up to 1,000 Apollo over four years, conditional on KPIs (theaiinsider.tech: 'with a potential global rollout of up to 1,000 units over the next four years'). This is a non-binding intent, recorded as a volume-estimate only; delivery status unchanged.",
+    "Held 2026-11-26: vg.hu (2026-11-25, citing autopro.hu) reports 'az Apptronik Apollo 2 humanoid robotjai végeztek alkatrész-előkészítési feladatokat' at the Mercedes-Benz Kecskemét plant, 'A kísérlet során 96 százalékos sikerességi arányt értek el.' and 'A kecskeméti és a sindelfingeni teszt egyelőre kísérleti projekt.' (https://vg.hu/cegvilag/2026/11/robotika-mercedes-kecskemet-google-deepmind-appronik). This record covers the original Apollo generation, the source names Apollo 2 and gives no date, robot count or independent verification, so no timeline or evidence entry is added."
   ],
-  "updated": "2026-09-27",
+  "updated": "2026-11-26",
   "media": [
     {
       "type": "patent",

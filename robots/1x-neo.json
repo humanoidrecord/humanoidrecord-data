@@ -206,9 +206,10 @@
   "notes": [
     "As of 2026-09-20, 1X has not published evidence of any consumer unit delivered — only preorder/deposit terms and a 2026 shipping promise. Per this dataset's rules, that keeps delivery.status at claimed, not shipped, regardless of marketing language like \"order today\".",
     "Height was not found stated on 1X's own current page during this build; third-party coverage estimates \"5-foot-6\" but that is not a manufacturer source, so height_cm is omitted here rather than sourced to a secondary outlet.",
-    "charge_time_min, battery_swappable, actuator_torque_nm, and sdk were left out (2026-09-21): 1x.tech/order states only a charge rate (\"6min per hour runtime\", not a single full-charge minutes figure) and does not state swappability, joint torque, or any developer SDK/API."
+    "charge_time_min, battery_swappable, actuator_torque_nm, and sdk were left out (2026-09-21): 1x.tech/order states only a charge rate (\"6min per hour runtime\", not a single full-charge minutes figure) and does not state swappability, joint torque, or any developer SDK/API.",
+    "Weight conflict (accessed 2026-12-05): AI Weekly (https://aiweekly.co/alerts/1xs-neo-humanoid-backflips-on-concrete-in-head-cam-video) writes 'NEO weighs 36 kilograms', while 1X's own page (https://www.1x.tech/discover/neo-home-robot) states 'At just 66 pounds (29.94 kg)'. Both kept; weight_kg stays on the manufacturer figure. The same article reports a 3.6-second head-cam backflip clip shared by CEO Bernt Børnich and says 1X did not disclose how the move was executed; no capability was added from this text report."
   ],
-  "updated": "2026-09-21",
+  "updated": "2026-12-05",
   "simulation": {
     "review": {
       "status": "not_confirmed",

@@ -315,5 +315,23 @@
       "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
     },
     "groups": []
-  }
+  },
+  "media": [
+    {
+      "type": "patent",
+      "file": "media/unitree-h1/usd1107770-fig1.png",
+      "caption": "FIG. 1 from Unitree's US design patent for a robot (published 30 December 2025); the handless forearms, box torso and large hip actuators match the original H1.",
+      "source": {
+        "url": "https://patents.google.com/patent/USD1107770S1/en",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "USPTO design patent",
+        "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+        "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference from the drawing: forearms ending without hands, a box-shaped torso and large hip actuators are distinctive of the H1."
+      },
+      "patent_number": "USD1,107,770 S",
+      "credit": "USPTO / Hangzhou Yushu Technology Co., Ltd. (Unitree)"
+    }
+  ]
 }

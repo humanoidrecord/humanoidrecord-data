@@ -35,20 +35,15 @@
       }
     },
     "dof": {
-      "value": 60,
+      "value": 76,
       "status": "claimed",
       "source": {
-        "url": "https://cnevpost.com/2024/11/06/xpeng-2024-ai-day/",
-        "quote": "has over 60 joints",
-        "accessed": "2026-09-27",
+        "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+        "quote": "IRON features 76 degrees of freedom and more than 1,500 tactile sensing points",
+        "accessed": "2026-11-26",
         "media_type": "article",
-        "publisher_type": "independent",
-        "review": {
-          "status": "insufficient",
-          "method": "text",
-          "checked": "2026-09-27",
-          "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
-        }
+        "publisher_type": "official",
+        "published": "2026-11-25"
       }
     },
     "hand_dof": {
@@ -131,6 +126,39 @@
       "source_name": "CnEVPost",
       "accessed": "2026-09-27",
       "status": "open"
+    },
+    {
+      "id": "xpeng-iron-public-release-2027-q2",
+      "claim": "IRON official public release; store-assistant training in XPENG retail stores from Q1 2027",
+      "target": "2027-Q2",
+      "made_on": "2026-11-25",
+      "quote": "IRON is scheduled to begin training as a store assistant in XPENG retail stores in Q1 2027",
+      "source_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+      "source_name": "XPENG press release, AI Day 2026",
+      "accessed": "2026-11-26",
+      "status": "open"
+    },
+    {
+      "id": "xpeng-iron-mass-production-2027-01",
+      "claim": "IRON hardware mass production formally begins",
+      "target": "2027-01",
+      "made_on": "2026-11-25",
+      "quote": "hardware mass production will formally begin in January 2027",
+      "source_url": "https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0",
+      "source_name": "Humanoids Daily, XPENG AI Day 2026 report",
+      "accessed": "2026-11-26",
+      "status": "open"
+    },
+    {
+      "id": "xpeng-iron-global-deliveries-2027-h2",
+      "claim": "Global deliveries of Iron begin",
+      "target": "2027-H2",
+      "made_on": "2026-12-01",
+      "quote": "global deliveries of the humanoid robot still scheduled to begin in the second half of 2027",
+      "source_url": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/",
+      "source_name": "CnEVPost, quoting XPeng VP Jacky Gu on Weibo",
+      "accessed": "2026-12-02",
+      "status": "open"
     }
   ],
   "media": [
@@ -154,9 +182,19 @@
     "Specs recorded here (178 cm / 70 kg / 60+ joints) are for the original Iron unveiled November 2024. The next-generation Iron shown at 2025 AI Day (Nov 5, 2025) has different hand dexterity: CnEVPost's 2025 coverage states 'a hand with 22 degrees of freedom', while a separate report cited elsewhere put per-hand DOF at 21 and total body DOF at 76 for the 2025 version. Updated full-body height/weight for the 2025 generation were not confirmed by a primary or press source during this session, so the 2024 figures are kept as the current record and the hand-DOF conflict is flagged rather than resolved.",
     "No shipped or independently verified customer deployment was found; XPeng has stated mass production is targeted for end of 2026 with deliveries/showroom deployment planned for 2027, which is a plan, not a shipped or demonstrated-in-production status.",
     "hand_dof (22) and compute (3x Turing chips, 2,250 TOPS) added 2026-09-20 from CnEVPost's 2025-11-05 coverage of the next-generation Iron shown at 2025 AI Day, i.e. a newer generation than the 2024 height/weight/dof figures kept above; per the discrepancy note already on file, a separate report elsewhere put per-hand DOF at 21 (vs. CnEVPost's 22) and total body DOF at 76 for this same 2025 generation -- that conflict is unresolved and CnEVPost's figure is used as the traceable press source. No fixed capability id in data/capabilities.json cleanly matches the 2025 catwalk/runway demonstration (no 'run' aerial-phase gait shown, no dexterous-hand task performed on stage), so no capabilities entry was added for this build.",
-    "locomotion left out (2026-09-21): cnevpost's launch coverage and Humanoids Daily's Shenzhen catwalk-debut article were checked; Humanoids Daily uses \"bipedal robots\" only in a general aside about fascia-layer damping, not as a direct statement about Iron itself, and no other fetched source gave a literal sentence naming Iron's own locomotion. Left out rather than inferred from the catwalk demo footage or the humanoid category."
+    "locomotion left out (2026-09-21): cnevpost's launch coverage and Humanoids Daily's Shenzhen catwalk-debut article were checked; Humanoids Daily uses \"bipedal robots\" only in a general aside about fascia-layer damping, not as a direct statement about Iron itself, and no other fetched source gave a literal sentence naming Iron's own locomotion. Left out rather than inferred from the catwalk demo footage or the humanoid category.",
+    "Battery update (2026-10-29): CnEVPost (https://cnevpost.com/2026/10/28/solid-state-batteries-xpeng-iron-small-batch-production/, accessed 2026-10-29) reports XPeng VP Gu Jie said solid-state batteries for Iron 'had begun rolling off the production line in small batches', with the robot itself still 'ahead of SOP'. Conflicting sources kept side by side: at the November 2025 unveiling XPeng said Iron would use all-solid-state batteries; Jipian Lab (as cited by CnEVPost) reported on 3 September 2026 that the production version would use solid-liquid hybrid (semi-solid-state) batteries. CnEVPost notes the new disclosure 'uses the term \"solid-state battery\" without specifying' which technology, with no energy density or volume figures. No battery spec recorded because the type is unresolved.",
+    "Update 2026-11-26 (XPENG AI Day, 2026-11-25): XPENG's own release (https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174) states 'IRON features 76 degrees of freedom and more than 1,500 tactile sensing points'; dof therefore changes from the earlier 60+ joints (original 2024 Iron, CnEVPost 2024-11-06: 'has over 60 joints') to 76 for the production-intent generation. Height and weight (178 cm / 70 kg) remain the 2024 figures; the new sources give none.",
+    "Hand DOF conflict kept open (2026-11-26): Humanoids Daily (https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0) writes 'The 1:1 human-proportioned arms and 21-degree-of-freedom hands feature 375 tactile sensors per hand', while the recorded value 22 comes from CnEVPost 2025-11-05 ('a hand with 22 degrees of freedom'). Both stay on file; hand_dof is not changed.",
+    "Timeline conflict (2026-11-26): XPENG's release gives only 'official public release targeted for Q2 2027' and no mass-production date. Humanoids Daily reports 'hardware mass production will formally begin in January 2027' in the article body, while its company-profile blurb on the same page says mass production and first deliveries target Q4 2026, matching the earlier promise xpeng-iron-mass-production-2026 (still open). Both promises are kept; neither is marked revised. No price announced: Humanoids Daily writes 'Pricing for the hardware, software tiers, and token plans has not yet been announced.'",
+    "Timeline corroboration (2026-11-27): CnEVPost (https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/, accessed 2026-11-27) writes 'Iron will enter hardware mass production in January 2027, begin training as a sales assistant in Xpeng's domestic retail stores in the first quarter, and see its official public release in the second quarter of 2027'. This matches Humanoids Daily's January 2027 mass-production line and conflicts with the earlier 'end of 2026' target (promise xpeng-iron-mass-production-2026, still open) and with Humanoids Daily's profile blurb (Q4 2026); all kept side by side, none chosen.",
+    "Official confirmation (2026-11-30): XPENG's own release 'XPENG Achieves New Milestone in Humanoid Robotics as IRON Brings Human-Centric Intelligence into the Mass Production Era' (https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c, published 2026-11-25, accessed 2026-11-30) states 'Hardware mass production is planned to begin in January 2027.' and 'IRON is scheduled to begin training as a store assistant in XPENG retail stores in Q1 2027'. This is the primary source for the January 2027 date earlier recorded via Humanoids Daily and CnEVPost; it conflicts with the earlier 'end of 2026' target (promise xpeng-iron-mass-production-2026, still open) and with Humanoids Daily's profile blurb (Q4 2026). All kept side by side, none chosen. No price on the page. Same release: 'automated line is designed to complete one IRON every 2.5 minutes' at full capacity (design target, not output).",
+    "Price report (2026-12-01): BigGo (https://finance.biggo.com/news/765e42c0-c9e3-4199-bc45-4a110b186f79, published 2026-12-01, accessed 2026-12-01) writes 'The IRON will be priced above 300,000 yuan (approximately $45,000)', attributing it to CEO He Xiaopeng's Bloomberg interview. This is a secondary paraphrase of a lower bound, not XPeng's own words or an exact price, so no price_history entry was added (schema requires tracing a claimed value to the manufacturer). It conflicts with the 2026-11-26 note 'Pricing ... has not yet been announced' (Humanoids Daily); both kept, neither chosen. Same article repeats mass production in January 2027 and sales launch in Q2 2027, consistent with promises already on file.",
+    "Export controls (2026-12-02): CnEVPost (https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/, published 2026-12-02, accessed 2026-12-02) reports XPeng VP Jacky Gu saying on Weibo that China's legged-robot export controls (announced 30 November, effective 29 December) 'will not affect complete-unit exports of Iron or its planned product and overseas roll-out timeline'. This is a company statement, not a restriction, so no export_restrictions entry. The H2 2027 global-delivery date is recorded as a promise next to the earlier 2027 promise.",
+    "Height/weight conflict (2026-12-02): CnEVPost (https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/) writes of the November 2025 generation 'Standing 170 cm tall and weighing 62 kg'; Brasil em Folhas (https://brasilemfolhas.com.br/2026/12/xpeng-apresenta-robo-humanoide-capaz-de-preparar-cafe, published 2026-12-01, accessed 2026-12-02) writes 'O robô possui 170 centímetros de altura e pesa 62 quilos.' Neither sentence quotes XPeng directly for these figures. They differ from the recorded 178 cm / 70 kg (original 2024 Iron). Both kept; specs not changed until a manufacturer source is found.",
+    "Price and launch report (accessed 2026-12-04): CarNewsChina (https://carnewschina.com/2026/12/03/xpengs-iron-robot-heads-for-mass-production-in-january-2027, 2026-12-03) writes that CEO He Xiaopeng said 'the company’s humanoid robots will sell for more than 300,000 yuan (44,700 USD) in China'. This is a paraphrased lower bound covering the company's humanoid robots, in line with the BigGo report of 2026-12-01, so price_history stays empty. The same article gives 'Second half of 2027: official launch to commercial customers.' while XPENG's release targets an official public release in Q2 2027; both are kept."
   ],
-  "updated": "2026-09-22",
+  "updated": "2026-12-04",
   "simulation": {
     "review": {
       "status": "not_confirmed",

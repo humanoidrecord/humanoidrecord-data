@@ -1,0 +1,76 @@
+{
+  "slug": "faraday-future-ff-nova",
+  "name": "FF Nova",
+  "manufacturer": {
+    "name": "Faraday Future",
+    "country": "US",
+    "url": "https://www.ff.com/"
+  },
+  "category": "compact",
+  "announced": {
+    "date": "2026-10-15",
+    "source": {
+      "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-and-ff-jointly-launch-ff-nova-first-embodied-ai-humanoid-robot-priced-below-2-500-in-us-ff-nova-mini-physical-ai-spark-program-curriculum-nova-reinforcement-learning-developer-program-and-developer-com-302910863.html",
+      "quote": "LOS ANGELES, Oct. 15, 2026",
+      "accessed": "2026-11-11",
+      "media_type": "article",
+      "publisher_type": "official"
+    }
+  },
+  "specs": {
+    "height_cm": {
+      "value": 49.7,
+      "status": "claimed",
+      "source": {
+        "url": "https://robotics.ff.com/us/nova/",
+        "quote": "49.7 cm Height (19.6 in)",
+        "accessed": "2026-11-11",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    },
+    "weight_kg": {
+      "value": 2.8,
+      "status": "claimed",
+      "source": {
+        "url": "https://robotics.ff.com/us/nova/",
+        "quote": "2.8 kg Weight (6.2 lb)",
+        "accessed": "2026-11-11",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    },
+    "dof": {
+      "value": 20,
+      "status": "claimed",
+      "source": {
+        "url": "https://robotics.ff.com/us/nova/",
+        "quote": "20 full-body degrees of freedom",
+        "accessed": "2026-11-11",
+        "media_type": "documentation",
+        "publisher_type": "official"
+      }
+    }
+  },
+  "price_history": [],
+  "delivery": {
+    "status": "announced-only",
+    "timeline": [
+      {
+        "date": "2026-10-15",
+        "event": "announced",
+        "detail": "FF EAI Robotics and Faraday Future jointly introduced FF Nova. The release describes invitation-only sales and units ready for immediate delivery; this is a manufacturer availability statement, without confirmation of a completed delivery or a named recipient. Delivery totals for the wider FF lineup do not establish delivery of this model.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "source": {
+          "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-and-ff-jointly-launch-ff-nova-first-embodied-ai-humanoid-robot-priced-below-2-500-in-us-ff-nova-mini-physical-ai-spark-program-curriculum-nova-reinforcement-learning-developer-program-and-developer-com-302910863.html",
+          "quote": "FF Nova, an entry-level embodied AI humanoid robot",
+          "accessed": "2026-11-11",
+          "media_type": "article",
+          "publisher_type": "official"
+        }
+      }
+    ]
+  },
+  "updated": "2026-11-11"
+}

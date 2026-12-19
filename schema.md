@@ -402,6 +402,11 @@ Only include an event once its date has real evidence. Do not invent a
 the last dated event. A `shipped` status may still be supported by undated
 physical-receipt evidence recorded separately below.
 
+A timeline event belongs in a generation-specific robot record only when the
+source connects that event to that exact variant. A generic product illustration,
+its caption, or unrelated surrounding text does not establish which generation
+an event concerns. Hold the event until a source establishes that connection.
+
 When a source supports physical receipt but does not establish an exact
 delivery date, record it in the optional `delivery.evidence` array instead of
 inventing a timeline date:
@@ -555,6 +560,10 @@ The validator rejects unsupported `documented` or `not_confirmed` safety
 states, source references outside an incident, and incident links to unknown
 robot slugs.
 
+## Compare pairs indexed by search engines
+
+`data/compare-featured.json` lists the editorial robot pairs (`{"a": slug, "b": slug, "why": text}`) whose `/compare/<a>-vs-<b>/` pages are indexed and listed in `sitemap.xml`. Pairs from the same maker are always indexed and need no entry. Every other pair page is still built and reachable, but carries `<meta name="robots" content="noindex, follow">`, because pages auto-generated for every robot pair are thin duplicate content. The build (`tools/compare-pairs.js`) fails when a listed slug does not exist in `data/robots/`. This file is not part of the robot or event schema and is not checked by `npm run validate`.
+
 ## Validation
 
 `tools/validate.js` enforces: required fields present, `status` is exactly
@@ -608,4 +617,4 @@ manufacturers or their investors. Costs are carried by elk.solutions. Data
 corrections come only with a public source. Automated checks are logged;
 every change is a public commit with its source.
 
-GitHub data mirror: [github.com/humanoidrecord/humanoidrecord-data](https://github.com/humanoidrecord/humanoidrecord-data). DOI: [10.5281/zenodo.22919641](https://doi.org/10.5281/zenodo.22919641).
+GitHub data mirror: [github.com/humanoidrecord/humanoidrecord-data](https://github.com/humanoidrecord/humanoidrecord-data). DOI (all versions, resolves to the latest): [10.5281/zenodo.22919640](https://doi.org/10.5281/zenodo.22919640).

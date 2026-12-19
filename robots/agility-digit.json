@@ -87,6 +87,19 @@
         },
         "variant": "Digit 5"
       }
+    },
+    "compute": {
+      "value": "NVIDIA IGX Thor",
+      "status": "claimed",
+      "source": {
+        "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-nvidia-collaboration-as-it-prepares-digit-5-for-commercial-scale",
+        "quote": "Digit® 5 will standardize on NVIDIA IGX Thor for its onboard compute",
+        "accessed": "2026-10-23",
+        "media_type": "documentation",
+        "publisher_type": "official",
+        "variant": "Digit 5",
+        "published": "2026-10-22"
+      }
     }
   },
   "price_history": [],
@@ -138,6 +151,17 @@
       "source_name": "Agility Robotics, Digit 5 announcement",
       "accessed": "2026-09-27",
       "status": "open"
+    },
+    {
+      "id": "agility-digit-5-ces-2027-debut",
+      "claim": "Digit 5 public in-person debut with live demonstrations at CES 2027 (prototype)",
+      "target": "2027-01-06",
+      "made_on": "2026-12-15",
+      "quote": "Digit 5 will make its public, in-person debut at CES.",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-showcase-next-generation-120000601.html",
+      "source_name": "Agility Robotics press release via GlobeNewswire/Yahoo Finance, 2026-12-15",
+      "accessed": "2026-12-16",
+      "status": "open"
     }
   ],
   "media": [
@@ -164,9 +188,15 @@
     "The prior generation's named, operating deployments (Ford 2020, GXO 2023-2024) are a different hardware generation and are tracked separately as agility-digit-gen4, so shipped status is never implied for a generation that has not shipped.",
     "Digit is sold as Robots-as-a-Service, not a one-time purchase, so price_history is intentionally empty — no credible per-unit or subscription price was located from a manufacturer source during this build.",
     "actuator_torque_nm, battery_wh, battery_swappable, sdk, warranty, and order_type were left out (2026-09-21): the Digit 5 announcement discloses only the 90-min/9-min runtime-and-charge figures and 'proprietary cycloidal actuator technology' without an Nm value, and directs buyers to a sales/quote page ('Deploy Digit') without a literal, quotable ordering-model or warranty statement.",
-    "locomotion left out (2026-09-21): agilityrobotics.com/solutions/digit-5, the Sept 2026 Digit 5 press release, IEEE Spectrum's coverage, and Agility's general Digit page were all checked; each describes leg joints, reach, or general humanoid-robot history in a bipedal category, but none gave a literal sentence stating Digit 5 itself is bipedal/two-legged. Left out rather than reused from the gen4 record's Amazon-newsroom quote, which covers a different hardware generation."
+    "locomotion left out (2026-09-21): agilityrobotics.com/solutions/digit-5, the Sept 2026 Digit 5 press release, IEEE Spectrum's coverage, and Agility's general Digit page were all checked; each describes leg joints, reach, or general humanoid-robot history in a bipedal category, but none gave a literal sentence stating Digit 5 itself is bipedal/two-legged. Left out rather than reused from the gen4 record's Amazon-newsroom quote, which covers a different hardware generation.",
+    "Battery partner (2026-10-16 scan): Agility's press release of 2026-10-15 names Nyobolt as the ultra-fast charging battery technology provider for Digit 5 and claims it enables more than 20 hours of work in a 24-hour day (quote: \"Digit 5 will deliver more than 20 hours of productive work in a 24-hour day\"; accessed 2026-10-16; source https://www.agilityrobotics.com/content/agility-robotics-selects-nyobolt-as-its-ultra-fast-charging-battery-technology-partner-for-digit-5). The release also says: \"Early access to Digit 5 equipped with Nyobolt's battery technology is expected to begin in the first half of 2027, with increasing availability over the following six to nine months\". Manufacturer claim only; consistent with the recorded 90-min runtime / 9-min charge.",
+    "Conflicting order reports (2026-11-07 scan, both kept, no choice made): AI Weekly (https://aiweekly.co/alerts/agility-robotics-debuts-on-nasdaq-as-first-pure-play-humanoid-ipo-with-300m-in) writes \"over $300M in committed multi-year Digit 5 orders and deployments at GXO, Schaeffler, and Toyota Motor Manufacturing Canada\"; Yahoo Finance (https://finance.yahoo.com/technology/articles/humanoid-robotics-firm-agility-goes-173209123.html) writes that Agility \"has $300 million in orders for its newest robot\" that \"come from a single (undisclosed) customer\". Tekedia (https://tekedia.com/agility-robotics-goes-public-with-2-5bn-valuation-as-humanoid-robot-economics-face-scrutiny) adds \"the orders are conditional on Agility meeting delivery deadlines\". Press coverage only; the manufacturer's own order statement above stays leading. Yahoo also writes Digit 5 \"is designed to work in proximity to people and could be certified next year\". Accessed 2026-11-07.",
+    "US Air Force contract (accessed 2026-12-04): the Asylon Robotics / Agility release of 2026-12-03 (https://finance.yahoo.com/technology/ai/articles/asylon-robotics-wins-multi-million-211000021.html) says 'the 18-month effort, led by Asylon Robotics, will integrate Digit into Asylon's DroneIQ command-and-control platform' for aircraft inspections at Robins Air Force Base. It also says 'Agility's Digit humanoid has completed more than 65,000 hours of real-world operation', a fleet-level manufacturer claim. The release does not state the Digit generation and reports no arrival of a unit, so no timeline event or delivery evidence was added to this record or to agility-digit-gen4.",
+    "US Air Force contract value (accessed 2026-12-05): heise (https://heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html, 2026-12-04) writes 'Die Air Force hat dem Unternehmen einen Auftrag im Umfang von knapp zwei Millionen US-Dollar zur Umsetzung des Projekts erteilt.' The contract holder is Asylon Robotics; this is a press figure for the 18-month project, not a Digit price. No unit arrival is reported, so no delivery event or evidence was added.",
+    "CES 2027 (accessed 2026-12-16): the Agility release of 2026-12-15 (https://finance.yahoo.com/technology/ai/articles/agility-robotics-showcase-next-generation-120000601.html) says 'Agility will demonstrate a prototype of its next-generation humanoid robot' at CES (Jan. 6-9, 2027) and repeats 'early access in the first half of 2027 with general availability targeted by the end of 2027'. A prototype showing is not a delivery; no spec or status changed.",
+    "Customer pipeline press report (accessed 2026-12-19, not a manufacturer statement): Blockonomi (https://blockonomi.com/agility-robotics-aglt-stock-jumps-21-after-adding-more-digit-robot-customers, 2026-12-18) writes \"The pipeline now holds 40 customers and prospects, up from 30 at the October investor day.\" and that AGCO and GXO Logistics signed new Digit deployments expected to begin in 2027. These are planned deployments, not deliveries, and the source does not say which Digit generation they concern, so no timeline event or shipped status is recorded. The same article repeats the \"more than $300 million in committed multi-year orders for Digit 5\" claim and says it depends on \"contract milestones, features and specifications\"."
   ],
-  "updated": "2026-10-04",
+  "updated": "2026-12-19",
   "simulation": {
     "review": {
       "status": "not_confirmed",

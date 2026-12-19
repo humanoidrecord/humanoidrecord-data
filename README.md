@@ -44,9 +44,14 @@ merged.
 ## Citing this data
 
 ```
-Data from humanoidrecord.com, CC BY 4.0. Retrieved 2026-10-14 from
+Data from humanoidrecord.com, CC BY 4.0. Retrieved 2026-12-19 from
 https://github.com/humanoidrecord/humanoidrecord-data
+DOI (all versions): https://doi.org/10.5281/zenodo.22919640
 ```
+
+Dated, citable snapshots are archived on Zenodo under the concept DOI
+[10.5281/zenodo.22919640](https://doi.org/10.5281/zenodo.22919640), which always resolves to the
+latest version.
 
 ## License
 

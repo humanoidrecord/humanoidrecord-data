@@ -133,6 +133,45 @@
             "reason": "The product-version announcement and future shipment schedule do not establish any product-version customer receipt."
           }
         }
+      },
+      {
+        "detail": "GlobalFoundries plans to begin testing Atlas at its fabs in early 2027 as the first customer outside the auto industry in Boston Dynamics' Early Adopter Program. This is a planned test, not a delivery.",
+        "source": {
+          "url": "https://heise.de/en/news/Humanoid-Atlas-robot-to-work-in-semiconductor-fab-for-first-time-11529299.html",
+          "quote": "the first customer outside the auto industry to join Boston Dynamics’ Early Adopter Program and test Atlas.",
+          "accessed": "2026-11-19",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "variant": "Atlas (generation not specified by source)",
+          "published": "2026-11-18",
+          "review": {
+            "status": "insufficient",
+            "method": "text",
+            "checked": "2026-11-19",
+            "reason": "Testing is planned from early 2027; no receipt or on-site use is reported, and the source does not name the Atlas generation."
+          }
+        }
+      },
+      {
+        "kind": "pilot",
+        "customer": "Hyundai Motor Group Metaplant America (Georgia)",
+        "detail": "Boston Dynamics released a video on 16 Dec 2026 of Atlas performing a full parts-sequencing job at the Robotics Meta-Plant Application Center inside Hyundai's Georgia plant. This is a proof-of-concept test cell; the source does not name the Atlas generation and does not report a delivery.",
+        "source": {
+          "url": "https://en.fnnews.com/news/202612170903596202",
+          "quote": "it has now performed the full process of arranging automotive parts in assembly order",
+          "accessed": "2026-12-17",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "variant": "Atlas (generation not specified by source)",
+          "published": "2026-12-17",
+          "evidence_date": "2026-12-16",
+          "review": {
+            "status": "insufficient",
+            "method": "text",
+            "checked": "2026-12-17",
+            "reason": "Independent text report of a manufacturer video; no video segment was watched, and the source does not state the Atlas generation or customer receipt of a unit."
+          }
+        }
       }
     ]
   },
@@ -219,7 +258,7 @@
     "battery_wh, charge_time_min, actuator_torque_nm, sdk, and warranty remain omitted for lack of Atlas-specific figures. No exact first-customer-delivery event or automotive delivery sector is asserted.",
     "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for electric Atlas -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
   ],
-  "updated": "2026-10-04",
+  "updated": "2026-12-17",
   "order_type": {
     "value": "quote",
     "status": "claimed",
@@ -231,6 +270,36 @@
     "note": "Atlas is offered through a qualified-prospect contact form, not a public cart/waitlist/preorder flow."
   },
   "media": [
+    {
+      "type": "photo",
+      "file": "media/boston-dynamics-atlas-electric/atlas-electric-hyundai-motorstudio-goyang.jpg",
+      "caption": "Electric Atlas on display at Hyundai Motorstudio Goyang, South Korea, July 2026.",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "other",
+        "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "CC BY-SA 4.0 by photographer Damian B Oh, taken 2026-07-21 at Hyundai Motorstudio Goyang, via Wikimedia Commons (File:Boston_Dynamics_Atlas_(1).jpg); resized for the web. Not one of the fixed manufacturer/patent license names, recorded as \"other\" with the CC BY-SA 4.0 deed linked."
+      },
+      "credit": "Photo: Damian B Oh, CC BY-SA 4.0"
+    },
+    {
+      "type": "photo",
+      "file": "media/boston-dynamics-atlas-electric/atlas-electric-hyundai-motorstudio-goyang-detail.jpg",
+      "caption": "Upper body and ring-lit head of the electric Atlas, Hyundai Motorstudio Goyang, July 2026.",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(2).jpg",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "other",
+        "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "CC BY-SA 4.0 by photographer Damian B Oh, taken 2026-07-21 at Hyundai Motorstudio Goyang, via Wikimedia Commons (File:Boston_Dynamics_Atlas_(2).jpg); resized for the web. Not one of the fixed manufacturer/patent license names, recorded as \"other\" with the CC BY-SA 4.0 deed linked."
+      },
+      "credit": "Photo: Damian B Oh, CC BY-SA 4.0"
+    },
     {
       "type": "patent",
       "file": "media/boston-dynamics-atlas-electric/usd1103236-fig1.png",

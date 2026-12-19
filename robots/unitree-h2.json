@@ -223,5 +223,23 @@
       "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
     },
     "groups": []
-  }
+  },
+  "media": [
+    {
+      "type": "patent",
+      "file": "media/unitree-h2/usd1139532-fig3.png",
+      "caption": "FIG. 3 (front view) from Unitree's US design patent 'Humanoid robot' (Chinese priority 29 May 2025), matched to the H2 by its adult proportions and face mask.",
+      "source": {
+        "url": "https://patents.google.com/patent/USD1139532S1/en",
+        "accessed": "2026-11-20"
+      },
+      "license": {
+        "name": "USPTO design patent",
+        "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+        "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference: the priority date precedes the H2 launch (October 2025), and the full-size proportions and masked face fit the H2 rather than the small R1 of the same year."
+      },
+      "patent_number": "USD1,139,532 S",
+      "credit": "USPTO / Hangzhou Yushu Technology Co., Ltd. (Unitree)"
+    }
+  ]
 }

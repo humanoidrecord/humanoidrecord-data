@@ -104,6 +104,21 @@
             "quote": "secures your place in the delivery queue",
             "accessed": "2026-09-20"
           }
+        },
+        {
+          "date": "2026-10-22",
+          "event": "announced",
+          "detail": "NEURA presented 4NE1 Gen 4, a slimmer and lighter generation running its Neuron AI model, at the opening of the TUM RoboGym in Munich.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://diariobitcoin.com/startups-verticales/neura-robotics-inaugura-en-munich-un-centro-de-entrenamiento-para-robots-y-presenta-su-nuevo-humanoide",
+            "quote": "La compañía lo describe como un modelo más delgado y ligero que sus versiones anteriores, y señala que funciona con Neuron AI",
+            "accessed": "2026-10-24",
+            "published": "2026-10-23",
+            "media_type": "article",
+            "publisher_type": "independent"
+          }
         }
       ]
     },
@@ -145,9 +160,12 @@
       "Degrees of freedom is reported inconsistently across secondary sources (35, 42+, 55 DoF) and could not be traced to one dated primary-source figure during this build, so the dof spec field is omitted rather than guessed.",
       "Battery runtime is widely reported as 6-8 hours across secondary/aggregator sites, but the primary product page and reservation page fetched during this build did not state a runtime figure, so battery_runtime_min is omitted.",
       "The manufacturer's official datasheet PDF (linked from the CES 2026 page) was not accessible as text during this build and should be added as a follow-up source for dof/battery.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for 4NE-1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for 4NE-1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Gen 4 (2026-10-23): neura-robotics.com/products/4ne1/ now presents 4NE1 Gen 4, 'a slimmer body ... 20% lighter than the generation before', 'already running in the [NEURA Gym] and being prepared for series production'. The same page lists payload '10-20' kg, while the payload_kg spec above (100 kg, quote '10-100', accessed 2026-09-20) came from the earlier version of that page; both figures are manufacturer claims for different page versions/generations and the spec is kept unchanged until the generation is clear. Height 180 cm, weight 80 kg and speed 5 km/h are unchanged on the new page. No dated Gen 4 launch or delivery event was recorded because the page gives no date.",
+      "Gen 4 date (2026-10-24): diariobitcoin (citing EU-Startups) dates the Gen 4 presentation to the TUM RoboGym opening on 2026-10-22; the earlier note's dateless manufacturer page is consistent with it. Specs on the manufacturer page remain unchanged.",
+      "Conflicting weight (2026-10-27): heise.de (https://heise.de/news/Neura-Robotics-zeigt-leichteren-humanoiden-Roboter-fuer-die-Serienfertigung-11500110.html, 2026-10-26) writes 'Neura spricht von einer Gewichtsreduktion von 20 Prozent im Vergleich zum Vorgänger. Er wiegt nun also nur noch etwa 64 kg bei einer Körpergröße von 1,8 m.' The 64 kg is heise's own arithmetic from the 20% figure; the manufacturer page (specs.weight_kg) still states 80 kg. Both kept; weight_kg unchanged until Neura states a Gen 4 weight directly."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-10-27",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -686,6 +704,19 @@
             "quote": "at least 1,000 Hexagon Robotics humanoids across its global production system by 2032",
             "accessed": "2026-09-21"
           }
+        },
+        {
+          "date": "2026-11-26",
+          "event": "preorders-open",
+          "detail": "Volvo Cars is deploying AEON humanoids at its Ghent (Belgium) plant for imitation-learning trials, targeting live production integration by mid-2027; this is a pilot/trial with a stated target, not a completed customer delivery.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "sector": "manufacturing",
+          "source": {
+            "url": "https://www.humanoidsdaily.com/news",
+            "quote": "Volvo Cars is deploying Hexagon Robotics’ wheeled AEON humanoid robots at its Belgian manufacturing facility for imitation-learning trials, targeting live production integration by mid-2027.",
+            "accessed": "2026-11-27"
+          }
         }
       ]
     },
@@ -706,9 +737,11 @@
       "Capabilities research (2026-09-20): secondary coverage (A3/automate.org, Mike Kalil) describes AEON generalizing from roughly 20 teleoperated demonstrations to autonomous operation via imitation learning, and lists pick-and-place, machine tending and inspection as target tasks. Both automate.org and robotics.hexagon.com returned HTTP 403 when fetched directly during this build, so no literal quote could be verified against the primary text within this session's timebox. The capabilities block is left empty rather than sourced to an unverified paraphrase; this should be revisited once those pages (or an accessible mirror) can be fetched.",
       "AEON is not sold publicly; Hexagon states it is deployed only through enterprise pilot partnerships (named: Schaeffler, Pilatus; BMW is cited by several secondary aggregator sites but was not confirmed on Hexagon's own pages during this build). No price has been published, so price_history is left empty rather than using the speculative ~$20,000 figure some aggregators cite.",
       "A November 2025 Hexagon press item (via Microsoft Ignite 2025 coverage) states AEON 'completed more than 1,600 missions without interruption' during pilot testing — evidence of extended demonstrated operation at partner sites, but not tied to a single uncut video or named unit delivery, so delivery.status is kept at 'claimed' rather than 'demonstrated' or 'shipped'.",
-      "walking_speed_kmh is converted from the manufacturer's stated 2.4 m/s (→ 8.64 km/h, rounded to 8.6 km/h)."
+      "walking_speed_kmh is converted from the manufacturer's stated 2.4 m/s (→ 8.64 km/h, rounded to 8.6 km/h).",
+      "Update 2026-11-27: Volvo Cars pilot at Ghent (Belgium) recorded as a pilot event from Humanoids Daily's news listing (literal quote verified). Hexagon's own release (robotics.hexagon.com/news/, 'Volvo Cars trains Hexagon Robotics’ humanoids for manufacturing', 2026-11-26) returned HTTP 403 to direct fetch, so no quote is taken from it. delivery.status stays 'claimed': trials and a mid-2027 production target are not a shipped delivery.",
+      "Update 2026-11-29: Motor16 (secondary, https://motor16.com/industria/volvo-robots-humanoides-gante, accessed 2026-11-29) reports the Volvo Ghent calendar as an expanded pilot in H1 2027 and real production use mid-2027: \"El piloto ampliado llega en el primer semestre de 2027 y el uso real en producción, a mediados de ese año.\" Same source gives payload 'hasta 10 kilos' (\"maneja cargas de hasta 10 kilos\"), which conflicts with the manufacturer's payload_kg spec (15 kg short-term, 8 kg constant carry, robotics.hexagon.com/product); both kept, manufacturer value left in specs, no silent choice. Height 1.65 m, weight 60 kg and ~2.4 m/s agree with existing specs."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-11-29",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -963,6 +996,22 @@
             "accessed": "2026-09-20"
           },
           "sector": "automotive"
+        },
+        {
+          "date": "2026-11-12",
+          "event": "volume-estimate",
+          "detail": "GXO and Apptronik signed a letter of intent for a potential global rollout of up to 1,000 Apollo units over four years, conditional on meeting agreed productivity, safety and operational requirements; initial North American deployment under a Robotics-as-a-Service model would start in late 2027. A letter of intent is not a delivery.",
+          "quantity_min": null,
+          "quantity_max": 1000,
+          "source": {
+            "url": "https://dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years",
+            "quote": "The initial deployment of those robots in North America would start in late 2027",
+            "accessed": "2026-11-13",
+            "published": "2026-11-12",
+            "media_type": "article",
+            "publisher_type": "independent"
+          },
+          "sector": "logistics"
         }
       ],
       "evidence": [
@@ -1014,9 +1063,11 @@
       "Shipped bar: Mercedes-Benz’s 18 March 2025 report names Apollo at its Digital Factory Campus and describes on-site production-environment data collection on its own channel. This supports a named physical customer pilot of Apollo, while the hardware generation, exact handover date, sale, count, and scaled deployment remain unproven. The former media.mbusa.com URL returned 404; the cited Mercedes-Benz group page is accessible.",
       "The separate GXO/Apptronik relationship (gxo.com, Aug 2024) does not clear the same bar: GXO's own news page (https://gxo.com/news_article/shaping-supply-chains-with-humanoid-technology/) lists Apollo alongside Digit and 'Reflex' but describes GXO as still evaluating Apollo in a lab setting before any live-facility deployment, unlike Digit which GXO describes as already live -- so Apollo-at-GXO is not treated as a second shipped delivery here; the Mercedes-Benz pilot is what carries this record to shipped.",
       "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures; Apollo was offered through enterprise pilots. The Mercedes-Benz first-demo event retains its automotive sector; no dated delivery event is asserted.",
-      "locomotion left out (2026-09-21): this record covers the original 2023 Apollo generation, not the later modular Apollo 2 (which apptronik.com/apollo/apollo-2 explicitly offers as \"a bipedal configuration\" or \"a wheeled base\"). The Robot Report's 2023 unveil article and the Mercedes-Benz Digital Factory Campus Berlin-Marienfelde press release/MANUS glove coverage used for this record's shipped status do not state which mobility base was used on site. No literal quote pins the original Apollo or its Mercedes deployment to legs vs. wheels, so the field stays empty per the task's Apollo special case (use what the source says about the Mercedes deployment, else omit)."
+      "locomotion left out (2026-09-21): this record covers the original 2023 Apollo generation, not the later modular Apollo 2 (which apptronik.com/apollo/apollo-2 explicitly offers as \"a bipedal configuration\" or \"a wheeled base\"). The Robot Report's 2023 unveil article and the Mercedes-Benz Digital Factory Campus Berlin-Marienfelde press release/MANUS glove coverage used for this record's shipped status do not state which mobility base was used on site. No literal quote pins the original Apollo or its Mercedes deployment to legs vs. wheels, so the field stays empty per the task's Apollo special case (use what the source says about the Mercedes deployment, else omit).",
+      "GXO LOI (2026-11-12): up to 1,000 Apollo over four years, conditional on KPIs (theaiinsider.tech: 'with a potential global rollout of up to 1,000 units over the next four years'). This is a non-binding intent, recorded as a volume-estimate only; delivery status unchanged.",
+      "Held 2026-11-26: vg.hu (2026-11-25, citing autopro.hu) reports 'az Apptronik Apollo 2 humanoid robotjai végeztek alkatrész-előkészítési feladatokat' at the Mercedes-Benz Kecskemét plant, 'A kísérlet során 96 százalékos sikerességi arányt értek el.' and 'A kecskeméti és a sindelfingeni teszt egyelőre kísérleti projekt.' (https://vg.hu/cegvilag/2026/11/robotika-mercedes-kecskemet-google-deepmind-appronik). This record covers the original Apollo generation, the source names Apollo 2 and gives no date, robot count or independent verification, so no timeline or evidence entry is added."
     ],
-    "updated": "2026-09-27",
+    "updated": "2026-11-26",
     "media": [
       {
         "type": "patent",
@@ -1193,6 +1244,45 @@
               "reason": "The product-version announcement and future shipment schedule do not establish any product-version customer receipt."
             }
           }
+        },
+        {
+          "detail": "GlobalFoundries plans to begin testing Atlas at its fabs in early 2027 as the first customer outside the auto industry in Boston Dynamics' Early Adopter Program. This is a planned test, not a delivery.",
+          "source": {
+            "url": "https://heise.de/en/news/Humanoid-Atlas-robot-to-work-in-semiconductor-fab-for-first-time-11529299.html",
+            "quote": "the first customer outside the auto industry to join Boston Dynamics’ Early Adopter Program and test Atlas.",
+            "accessed": "2026-11-19",
+            "media_type": "article",
+            "publisher_type": "independent",
+            "variant": "Atlas (generation not specified by source)",
+            "published": "2026-11-18",
+            "review": {
+              "status": "insufficient",
+              "method": "text",
+              "checked": "2026-11-19",
+              "reason": "Testing is planned from early 2027; no receipt or on-site use is reported, and the source does not name the Atlas generation."
+            }
+          }
+        },
+        {
+          "kind": "pilot",
+          "customer": "Hyundai Motor Group Metaplant America (Georgia)",
+          "detail": "Boston Dynamics released a video on 16 Dec 2026 of Atlas performing a full parts-sequencing job at the Robotics Meta-Plant Application Center inside Hyundai's Georgia plant. This is a proof-of-concept test cell; the source does not name the Atlas generation and does not report a delivery.",
+          "source": {
+            "url": "https://en.fnnews.com/news/202612170903596202",
+            "quote": "it has now performed the full process of arranging automotive parts in assembly order",
+            "accessed": "2026-12-17",
+            "media_type": "article",
+            "publisher_type": "independent",
+            "variant": "Atlas (generation not specified by source)",
+            "published": "2026-12-17",
+            "evidence_date": "2026-12-16",
+            "review": {
+              "status": "insufficient",
+              "method": "text",
+              "checked": "2026-12-17",
+              "reason": "Independent text report of a manufacturer video; no video segment was watched, and the source does not state the Atlas generation or customer receipt of a unit."
+            }
+          }
         }
       ]
     },
@@ -1279,7 +1369,7 @@
       "battery_wh, charge_time_min, actuator_torque_nm, sdk, and warranty remain omitted for lack of Atlas-specific figures. No exact first-customer-delivery event or automotive delivery sector is asserted.",
       "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for electric Atlas -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
     ],
-    "updated": "2026-10-04",
+    "updated": "2026-12-17",
     "order_type": {
       "value": "quote",
       "status": "claimed",
@@ -1291,6 +1381,36 @@
       "note": "Atlas is offered through a qualified-prospect contact form, not a public cart/waitlist/preorder flow."
     },
     "media": [
+      {
+        "type": "photo",
+        "file": "media/boston-dynamics-atlas-electric/atlas-electric-hyundai-motorstudio-goyang.jpg",
+        "caption": "Electric Atlas on display at Hyundai Motorstudio Goyang, South Korea, July 2026.",
+        "source": {
+          "url": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(1).jpg",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "other",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "CC BY-SA 4.0 by photographer Damian B Oh, taken 2026-07-21 at Hyundai Motorstudio Goyang, via Wikimedia Commons (File:Boston_Dynamics_Atlas_(1).jpg); resized for the web. Not one of the fixed manufacturer/patent license names, recorded as \"other\" with the CC BY-SA 4.0 deed linked."
+        },
+        "credit": "Photo: Damian B Oh, CC BY-SA 4.0"
+      },
+      {
+        "type": "photo",
+        "file": "media/boston-dynamics-atlas-electric/atlas-electric-hyundai-motorstudio-goyang-detail.jpg",
+        "caption": "Upper body and ring-lit head of the electric Atlas, Hyundai Motorstudio Goyang, July 2026.",
+        "source": {
+          "url": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Atlas_(2).jpg",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "other",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "CC BY-SA 4.0 by photographer Damian B Oh, taken 2026-07-21 at Hyundai Motorstudio Goyang, via Wikimedia Commons (File:Boston_Dynamics_Atlas_(2).jpg); resized for the web. Not one of the fixed manufacturer/patent license names, recorded as \"other\" with the CC BY-SA 4.0 deed linked."
+        },
+        "credit": "Photo: Damian B Oh, CC BY-SA 4.0"
+      },
       {
         "type": "patent",
         "file": "media/boston-dynamics-atlas-electric/usd1103236-fig1.png",
@@ -1388,7 +1508,48 @@
     "price_history": [],
     "delivery": {
       "status": "shipped",
-      "timeline": [],
+      "timeline": [
+        {
+          "date": "2026-10-26",
+          "event": "announced",
+          "detail": "GXO and Agility announce expanded deployment of Digit to GXO sites in North Carolina and Tennessee, with additional sites in 2027. This is an announcement, not receipt; the release does not name the Digit generation.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "sector": "logistics",
+          "source": {
+            "url": "https://finance.yahoo.com/technology/ai/articles/gxo-agility-robotics-expand-partnership-110000952.html",
+            "quote": "Digit humanoid robots to expand to additional GXO sites in 2027, building on industry-first Robots-as-a-Service agreement",
+            "accessed": "2026-10-27",
+            "media_type": "article",
+            "publisher_type": "official",
+            "variant": "Digit (generation not stated in release)",
+            "published": "2026-10-26",
+            "review": {
+              "status": "supported",
+              "method": "text",
+              "checked": "2026-10-27",
+              "reason": "Joint release announces future expansion; no handover is established."
+            }
+          }
+        },
+        {
+          "date": "2026-11-11",
+          "event": "announced",
+          "detail": "Trasporto Europa reports GXO will add Digit 4 robots at two more warehouses (Statesville, Lebanon) starting early 2027. Announcement, not receipt.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "sector": "logistics",
+          "source": {
+            "url": "https://trasportoeuropa.it/notizie/logistica/gxo-estende-i-robot-umanoidi-a-due-magazzini",
+            "quote": "Le installazioni cominceranno all'inizio del 2027 con il modello Digit 4",
+            "accessed": "2026-11-12",
+            "media_type": "article",
+            "publisher_type": "independent",
+            "variant": "Digit 4",
+            "published": "2026-11-11"
+          }
+        }
+      ],
       "evidence": [
         {
           "kind": "deployment",
@@ -1446,6 +1607,66 @@
               "method": "text",
               "checked": "2026-09-27",
               "reason": "Future-tense testing statement alone does not prove receipt or this record’s hardware generation."
+            }
+          }
+        },
+        {
+          "kind": "deployment",
+          "customer": "GXO / Flowery Branch",
+          "detail": "Joint GXO and Agility press release (GLOBE NEWSWIRE, 2026-10-26) reports Digit has moved more than 100,000 totes at GXO's Flowery Branch facility. The release does not name the Digit generation, the exact delivery date or the unit count.",
+          "source": {
+            "url": "https://finance.yahoo.com/technology/ai/articles/gxo-agility-robotics-expand-partnership-110000952.html",
+            "quote": "Since then, Digit has moved more than 100,000 totes at the Flowery Branch facility",
+            "accessed": "2026-10-27",
+            "media_type": "article",
+            "publisher_type": "official",
+            "variant": "Digit (generation not stated in release)",
+            "published": "2026-10-26",
+            "review": {
+              "status": "supported",
+              "method": "text",
+              "checked": "2026-10-27",
+              "reason": "Joint release by customer and manufacturer supports operation at the named site; generation is not stated, so it is linked to Digit 4 only through the earlier Agility statement."
+            }
+          }
+        },
+        {
+          "kind": "deployment",
+          "customer": "Toyota Motor Manufacturing Canada",
+          "detail": "Agility names Toyota Motor Manufacturing Canada among the customer sites where Digit 4 has worked. No arrival date or unit count is given.",
+          "source": {
+            "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+            "quote": "Digit 4 has logged more than 65,000 hours of operational time and work across numerous customer sites in North America, including GXO, Schaeffler, Amazon, and Toyota Motor Manufacturing Canada",
+            "accessed": "2026-12-02",
+            "media_type": "article",
+            "publisher_type": "official",
+            "variant": "Digit 4",
+            "published": "2026-09-15",
+            "review": {
+              "status": "supported",
+              "method": "text",
+              "checked": "2026-12-02",
+              "reason": "Manufacturer names this customer for Digit 4; not independent verification, no delivery date or count."
+            }
+          }
+        },
+        {
+          "kind": "deployment",
+          "customer": "Toyota Motor Manufacturing Canada",
+          "detail": "The Globe and Mail reports that Agility announced in February 2026 that Toyota Motor Manufacturing Canada deployed seven Digit robots on its assembly line in Woodstock, Ontario. The article does not name the generation.",
+          "source": {
+            "url": "https://www.theglobeandmail.com/business/industry-news/property-report/article-humanoid-robots-make-debut-in-commercial-property-settings/",
+            "quote": "Toyota Motor Manufacturing Canada deployed seven of its Digit robots on its assembly line in Woodstock, Ont.",
+            "accessed": "2026-12-02",
+            "media_type": "article",
+            "publisher_type": "independent",
+            "variant": "Digit (generation not stated in article)",
+            "published": "2026-12-01",
+            "review": {
+              "status": "supported",
+              "method": "text",
+              "checked": "2026-12-02",
+              "reason": "Press retelling of a manufacturer announcement; linked to Digit 4 only through Agility's separate statement."
             }
           }
         }
@@ -1520,9 +1741,12 @@
       "No directly sourced height, weight, payload, or battery specifications for Digit 4 were located during this build, so specs remain empty rather than borrowing Digit 5 figures. See agility-digit for the distinct Digit 5 generation and its claimed specifications.",
       "Digit is sold as Robots-as-a-Service, not a one-time purchase, so price_history is intentionally empty.",
       "Shipped status rests on GXO’s named operational Digit deployment, with Agility’s 15 September 2026 account explicitly identifying the GXO robots as Digit 4. Amazon’s 2023 future-tense testing announcement remains insufficient for customer receipt in that report; Ford 2020 is excluded from this generation. Exact delivery dates, unit counts, and independent variant verification remain unknown.",
-      "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures for this generation. No exact first-customer-delivery event or sector is asserted."
+      "actuator_torque_nm, battery_wh, charge_time_min, sdk, warranty, and order_type remain omitted for lack of sourced figures for this generation. No exact first-customer-delivery event or sector is asserted.",
+      "Scan 2026-10-27: the joint GXO/Agility release (2026-10-26) does not state which Digit generation goes to the new North Carolina and Tennessee sites. A Humanoids Daily headline says 'Starting With Digit 4'; that page was not verified, so the expansion is recorded as an announcement without a generation.",
+      "Scan 2026-11-12: Trasporto Europa (secondary press) says the 2027 GXO expansion to Statesville and Lebanon starts with Digit 4, and that Digit at Flowery Branch has moved over 100,000 units (\"ne ha movimentati oltre 100mila\"). This fills the generation gap noted on 2026-10-27, but only via press, not the joint release.",
+      "Scan 2026-12-02: added Toyota Motor Manufacturing Canada deployment evidence. The count of seven comes from The Globe and Mail (2026-12-01), retelling Agility's February announcement without a generation; Agility's 15 September 2026 release names the site for Digit 4. No timeline event, since no exact date is established."
     ],
-    "updated": "2026-09-27",
+    "updated": "2026-12-02",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -1635,6 +1859,19 @@
           },
           "variant": "Digit 5"
         }
+      },
+      "compute": {
+        "value": "NVIDIA IGX Thor",
+        "status": "claimed",
+        "source": {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-nvidia-collaboration-as-it-prepares-digit-5-for-commercial-scale",
+          "quote": "Digit® 5 will standardize on NVIDIA IGX Thor for its onboard compute",
+          "accessed": "2026-10-23",
+          "media_type": "documentation",
+          "publisher_type": "official",
+          "variant": "Digit 5",
+          "published": "2026-10-22"
+        }
       }
     },
     "price_history": [],
@@ -1686,6 +1923,17 @@
         "source_name": "Agility Robotics, Digit 5 announcement",
         "accessed": "2026-09-27",
         "status": "open"
+      },
+      {
+        "id": "agility-digit-5-ces-2027-debut",
+        "claim": "Digit 5 public in-person debut with live demonstrations at CES 2027 (prototype)",
+        "target": "2027-01-06",
+        "made_on": "2026-12-15",
+        "quote": "Digit 5 will make its public, in-person debut at CES.",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-showcase-next-generation-120000601.html",
+        "source_name": "Agility Robotics press release via GlobeNewswire/Yahoo Finance, 2026-12-15",
+        "accessed": "2026-12-16",
+        "status": "open"
       }
     ],
     "media": [
@@ -1712,9 +1960,15 @@
       "The prior generation's named, operating deployments (Ford 2020, GXO 2023-2024) are a different hardware generation and are tracked separately as agility-digit-gen4, so shipped status is never implied for a generation that has not shipped.",
       "Digit is sold as Robots-as-a-Service, not a one-time purchase, so price_history is intentionally empty — no credible per-unit or subscription price was located from a manufacturer source during this build.",
       "actuator_torque_nm, battery_wh, battery_swappable, sdk, warranty, and order_type were left out (2026-09-21): the Digit 5 announcement discloses only the 90-min/9-min runtime-and-charge figures and 'proprietary cycloidal actuator technology' without an Nm value, and directs buyers to a sales/quote page ('Deploy Digit') without a literal, quotable ordering-model or warranty statement.",
-      "locomotion left out (2026-09-21): agilityrobotics.com/solutions/digit-5, the Sept 2026 Digit 5 press release, IEEE Spectrum's coverage, and Agility's general Digit page were all checked; each describes leg joints, reach, or general humanoid-robot history in a bipedal category, but none gave a literal sentence stating Digit 5 itself is bipedal/two-legged. Left out rather than reused from the gen4 record's Amazon-newsroom quote, which covers a different hardware generation."
+      "locomotion left out (2026-09-21): agilityrobotics.com/solutions/digit-5, the Sept 2026 Digit 5 press release, IEEE Spectrum's coverage, and Agility's general Digit page were all checked; each describes leg joints, reach, or general humanoid-robot history in a bipedal category, but none gave a literal sentence stating Digit 5 itself is bipedal/two-legged. Left out rather than reused from the gen4 record's Amazon-newsroom quote, which covers a different hardware generation.",
+      "Battery partner (2026-10-16 scan): Agility's press release of 2026-10-15 names Nyobolt as the ultra-fast charging battery technology provider for Digit 5 and claims it enables more than 20 hours of work in a 24-hour day (quote: \"Digit 5 will deliver more than 20 hours of productive work in a 24-hour day\"; accessed 2026-10-16; source https://www.agilityrobotics.com/content/agility-robotics-selects-nyobolt-as-its-ultra-fast-charging-battery-technology-partner-for-digit-5). The release also says: \"Early access to Digit 5 equipped with Nyobolt's battery technology is expected to begin in the first half of 2027, with increasing availability over the following six to nine months\". Manufacturer claim only; consistent with the recorded 90-min runtime / 9-min charge.",
+      "Conflicting order reports (2026-11-07 scan, both kept, no choice made): AI Weekly (https://aiweekly.co/alerts/agility-robotics-debuts-on-nasdaq-as-first-pure-play-humanoid-ipo-with-300m-in) writes \"over $300M in committed multi-year Digit 5 orders and deployments at GXO, Schaeffler, and Toyota Motor Manufacturing Canada\"; Yahoo Finance (https://finance.yahoo.com/technology/articles/humanoid-robotics-firm-agility-goes-173209123.html) writes that Agility \"has $300 million in orders for its newest robot\" that \"come from a single (undisclosed) customer\". Tekedia (https://tekedia.com/agility-robotics-goes-public-with-2-5bn-valuation-as-humanoid-robot-economics-face-scrutiny) adds \"the orders are conditional on Agility meeting delivery deadlines\". Press coverage only; the manufacturer's own order statement above stays leading. Yahoo also writes Digit 5 \"is designed to work in proximity to people and could be certified next year\". Accessed 2026-11-07.",
+      "US Air Force contract (accessed 2026-12-04): the Asylon Robotics / Agility release of 2026-12-03 (https://finance.yahoo.com/technology/ai/articles/asylon-robotics-wins-multi-million-211000021.html) says 'the 18-month effort, led by Asylon Robotics, will integrate Digit into Asylon's DroneIQ command-and-control platform' for aircraft inspections at Robins Air Force Base. It also says 'Agility's Digit humanoid has completed more than 65,000 hours of real-world operation', a fleet-level manufacturer claim. The release does not state the Digit generation and reports no arrival of a unit, so no timeline event or delivery evidence was added to this record or to agility-digit-gen4.",
+      "US Air Force contract value (accessed 2026-12-05): heise (https://heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html, 2026-12-04) writes 'Die Air Force hat dem Unternehmen einen Auftrag im Umfang von knapp zwei Millionen US-Dollar zur Umsetzung des Projekts erteilt.' The contract holder is Asylon Robotics; this is a press figure for the 18-month project, not a Digit price. No unit arrival is reported, so no delivery event or evidence was added.",
+      "CES 2027 (accessed 2026-12-16): the Agility release of 2026-12-15 (https://finance.yahoo.com/technology/ai/articles/agility-robotics-showcase-next-generation-120000601.html) says 'Agility will demonstrate a prototype of its next-generation humanoid robot' at CES (Jan. 6-9, 2027) and repeats 'early access in the first half of 2027 with general availability targeted by the end of 2027'. A prototype showing is not a delivery; no spec or status changed.",
+      "Customer pipeline press report (accessed 2026-12-19, not a manufacturer statement): Blockonomi (https://blockonomi.com/agility-robotics-aglt-stock-jumps-21-after-adding-more-digit-robot-customers, 2026-12-18) writes \"The pipeline now holds 40 customers and prospects, up from 30 at the October investor day.\" and that AGCO and GXO Logistics signed new Digit deployments expected to begin in 2027. These are planned deployments, not deliveries, and the source does not say which Digit generation they concern, so no timeline event or shipped status is recorded. The same article repeats the \"more than $300 million in committed multi-year orders for Digit 5\" claim and says it depends on \"contract milestones, features and specifications\"."
     ],
-    "updated": "2026-10-04",
+    "updated": "2026-12-19",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -1921,6 +2175,82 @@
     }
   },
   {
+    "slug": "faraday-future-ff-nova",
+    "name": "FF Nova",
+    "manufacturer": {
+      "name": "Faraday Future",
+      "country": "US",
+      "url": "https://www.ff.com/"
+    },
+    "category": "compact",
+    "announced": {
+      "date": "2026-10-15",
+      "source": {
+        "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-and-ff-jointly-launch-ff-nova-first-embodied-ai-humanoid-robot-priced-below-2-500-in-us-ff-nova-mini-physical-ai-spark-program-curriculum-nova-reinforcement-learning-developer-program-and-developer-com-302910863.html",
+        "quote": "LOS ANGELES, Oct. 15, 2026",
+        "accessed": "2026-11-11",
+        "media_type": "article",
+        "publisher_type": "official"
+      }
+    },
+    "specs": {
+      "height_cm": {
+        "value": 49.7,
+        "status": "claimed",
+        "source": {
+          "url": "https://robotics.ff.com/us/nova/",
+          "quote": "49.7 cm Height (19.6 in)",
+          "accessed": "2026-11-11",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      },
+      "weight_kg": {
+        "value": 2.8,
+        "status": "claimed",
+        "source": {
+          "url": "https://robotics.ff.com/us/nova/",
+          "quote": "2.8 kg Weight (6.2 lb)",
+          "accessed": "2026-11-11",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      },
+      "dof": {
+        "value": 20,
+        "status": "claimed",
+        "source": {
+          "url": "https://robotics.ff.com/us/nova/",
+          "quote": "20 full-body degrees of freedom",
+          "accessed": "2026-11-11",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      }
+    },
+    "price_history": [],
+    "delivery": {
+      "status": "announced-only",
+      "timeline": [
+        {
+          "date": "2026-10-15",
+          "event": "announced",
+          "detail": "FF EAI Robotics and Faraday Future jointly introduced FF Nova. The release describes invitation-only sales and units ready for immediate delivery; this is a manufacturer availability statement, without confirmation of a completed delivery or a named recipient. Delivery totals for the wider FF lineup do not establish delivery of this model.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-and-ff-jointly-launch-ff-nova-first-embodied-ai-humanoid-robot-priced-below-2-500-in-us-ff-nova-mini-physical-ai-spark-program-curriculum-nova-reinforcement-learning-developer-program-and-developer-com-302910863.html",
+            "quote": "FF Nova, an entry-level embodied AI humanoid robot",
+            "accessed": "2026-11-11",
+            "media_type": "article",
+            "publisher_type": "official"
+          }
+        }
+      ]
+    },
+    "updated": "2026-11-11"
+  },
+  {
     "slug": "figure-03",
     "name": "Figure 03",
     "manufacturer": {
@@ -2077,7 +2407,8 @@
       "No manufacturer-published height/weight/DoF spec sheet for Figure 03 was located on figure.ai during this build (figure.ai/product returned HTTP 404); specs are left empty rather than filled from secondary blogs. Follow-up: check Figure's press kit or a dated product page once published.",
       "Shipped bar: BMW’s own dated photo captions identify a Figure 03 at Plant Spartanburg, and Figure says the model arrived in Hall 52 for a logistics demonstration. This supports exact-model presence at a named customer, but no exact delivery day, sale, transfer of title, quantity, or scaled operation.",
       "The general introduction timeline event has no sector; the first-demo event retains its automotive sector. No exact first-customer-delivery event is asserted.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Figure 03 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Figure 03 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Production volume claim (2026-11-01): BigGo Finance (https://finance.biggo.com/news/5a814ee6-4d28-46cd-9053-dbcbf9fcab80, published 2026-10-31), summarising a Figure all-hands video, writes: 'cumulative output reached 1,000 units this summer'. Secondary report of a manufacturer claim; output, not deliveries or customer placements; no exact date, so no volume-estimate timeline event and delivery.status unchanged. The same article says Figure 04 completed design lock; Figure 04 is not in the dataset."
     ],
     "updated": "2026-10-04",
     "media": [
@@ -2471,7 +2802,20 @@
         "note": "Manufacturer spec table states the chassis is a '4-wheel omnidirectional mobile base' (4轮全向移动底盘); G1 has articulated legs/torso/arms for manipulation but moves on a wheeled base, not by walking -- consistent with the pick-and-place capability entry above and the JD storefront listing."
       }
     },
-    "price_history": [],
+    "price_history": [
+      {
+        "date": "2026-11-17",
+        "amount": 699000,
+        "currency": "CNY",
+        "variant": "Basic version",
+        "status": "claimed",
+        "source": {
+          "url": "https://eu.36kr.com/en/p/4074655957030791",
+          "quote": "priced at 699,000 yuan per unit",
+          "accessed": "2026-11-18"
+        }
+      }
+    ],
     "delivery": {
       "status": "claimed",
       "timeline": [
@@ -2538,7 +2882,8 @@
       "https://www.galbot.com/product (the English marketing page linked from search results) returned empty/no renderable content when fetched directly during this build; the specs above come from the manufacturer's Chinese product page (galbot.com/g1/) instead.",
       "The Robot Report (2025-12-23) reports named customers (CATL, Bosch, Toyota, Hyundai, Xuanwu Hospital) and 'Galbot Store' retail deployments in '30+ cities', which is stronger than a bare claim, but the article does not itself supply photo/video evidence of a specific unit, an invoice, a serial number, or a customs record for any single named customer, so delivery.status is kept at 'claimed' rather than 'shipped' or 'demonstrated' per this schema's strict evidentiary bar. This should be revisited if a primary customer case study or unboxing surfaces.",
       "No price was found on a primary manufacturer or press source during this build; price_history is left empty.",
-      "Shipped-bar research (2026-09-20): Galbot's own materials and The Robot Report describe G1 running autonomously in pharmacy retail settings (\"nearly 10 stores in Beijing\") and cite CATL and Bosch as investor/deployment partners, but per our own fetch of the Robot Report piece, no store or partner site is named specifically, and the CATL/Bosch language is about a joint venture and future collaboration, not a documented physical unit in either company's possession with photo plus invoice/serial/unboxing/customs. Not upgraded to shipped."
+      "Shipped-bar research (2026-09-20): Galbot's own materials and The Robot Report describe G1 running autonomously in pharmacy retail settings (\"nearly 10 stores in Beijing\") and cite CATL and Bosch as investor/deployment partners, but per our own fetch of the Robot Report piece, no store or partner site is named specifically, and the CATL/Bosch language is about a joint venture and future collaboration, not a documented physical unit in either company's possession with photo plus invoice/serial/unboxing/customs. Not upgraded to shipped.",
+      "Price (2026-11-18): 36Kr (2026-11-17) states the basic version of Galbot G1 is priced at 699,000 yuan per unit; the article is a secondary report with no manufacturer price page or named buyer, so the status stays claimed. The earlier note that no price was found on a primary source remains true."
     ],
     "updated": "2026-09-21",
     "simulation": {
@@ -2987,6 +3332,75 @@
     }
   },
   {
+    "slug": "agibot-g2-max",
+    "name": "G2 Max",
+    "manufacturer": {
+      "name": "AgiBot (Zhiyuan Robotics)",
+      "country": "CN",
+      "url": "https://www.agibot.com"
+    },
+    "category": "industrial",
+    "announced": {
+      "date": "2026-10-29",
+      "source": {
+        "url": "https://www.agibot.com/article/231/detail/131.html",
+        "quote": "AGIBOT launched G2 Max",
+        "accessed": "2026-11-09",
+        "media_type": "article",
+        "publisher_type": "official"
+      }
+    },
+    "specs": {
+      "dof": {
+        "value": 21,
+        "status": "claimed",
+        "source": {
+          "url": "https://www.agibot.com/article/231/detail/131.html",
+          "quote": "21 degrees of freedom",
+          "accessed": "2026-11-09",
+          "media_type": "article",
+          "publisher_type": "official"
+        }
+      },
+      "payload_kg": {
+        "value": 40,
+        "status": "claimed",
+        "source": {
+          "url": "https://robotstart.info/article/2026/11/11/382619.html",
+          "quote": "映像内の表示によると、可搬重量は両腕で40kg、ピーク時で50kgである。",
+          "accessed": "2026-11-12",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "published": "2026-11-11"
+        }
+      }
+    },
+    "price_history": [],
+    "delivery": {
+      "status": "announced-only",
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "event": "announced",
+          "detail": "AGIBOT launched the G2 Max industrial robot at Innovation Day 2026 in Shanghai.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://www.agibot.com/article/231/detail/131.html",
+            "quote": "AGIBOT launched G2 Max",
+            "accessed": "2026-11-09",
+            "media_type": "article",
+            "publisher_type": "official"
+          }
+        }
+      ]
+    },
+    "updated": "2026-11-12",
+    "notes": [
+      "Payload (2026-11-12 scan): robotstart.info reports from on-screen text in AGIBOT's video a dual-arm payload of 40 kg (50 kg peak); 40 kg recorded. The same article quotes on-screen text that the robot is 'already deployed on production lines' of major consumer-goods, e-commerce and food firms (大手の日用消費財、Eコマース、食品企業の生産ラインに既に導入されている); no customer is named, so no delivery is recorded."
+    ]
+  },
+  {
     "slug": "fourier-gr-2",
     "name": "GR-2",
     "manufacturer": {
@@ -3220,7 +3634,25 @@
         "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
       },
       "groups": []
-    }
+    },
+    "media": [
+      {
+        "type": "patent",
+        "file": "media/fourier-gr-2/usd1139706-fig1.png",
+        "caption": "FIG. 1 from Fourier's US design patent for a robot (Chinese priority 27 August 2024), matched to the GR-2 by date and form.",
+        "source": {
+          "url": "https://patents.google.com/patent/USD1139706S1/en",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "USPTO design patent",
+          "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+          "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference: the priority date falls a month before the GR-2 launch (September 2024) and the visor head and proportions match; Fourier's later design USD1,142,562 S (filed July 2025) fits the GR-3."
+        },
+        "patent_number": "USD1,139,706 S",
+        "credit": "USPTO / Shanghai Fourier Intelligence Co., Ltd."
+      }
+    ]
   },
   {
     "slug": "unitree-h1",
@@ -3539,7 +3971,25 @@
         "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
       },
       "groups": []
-    }
+    },
+    "media": [
+      {
+        "type": "patent",
+        "file": "media/unitree-h1/usd1107770-fig1.png",
+        "caption": "FIG. 1 from Unitree's US design patent for a robot (published 30 December 2025); the handless forearms, box torso and large hip actuators match the original H1.",
+        "source": {
+          "url": "https://patents.google.com/patent/USD1107770S1/en",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "USPTO design patent",
+          "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+          "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference from the drawing: forearms ending without hands, a box-shaped torso and large hip actuators are distinctive of the H1."
+        },
+        "patent_number": "USD1,107,770 S",
+        "credit": "USPTO / Hangzhou Yushu Technology Co., Ltd. (Unitree)"
+      }
+    ]
   },
   {
     "slug": "unitree-h2",
@@ -3766,7 +4216,25 @@
         "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
       },
       "groups": []
-    }
+    },
+    "media": [
+      {
+        "type": "patent",
+        "file": "media/unitree-h2/usd1139532-fig3.png",
+        "caption": "FIG. 3 (front view) from Unitree's US design patent 'Humanoid robot' (Chinese priority 29 May 2025), matched to the H2 by its adult proportions and face mask.",
+        "source": {
+          "url": "https://patents.google.com/patent/USD1139532S1/en",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "USPTO design patent",
+          "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+          "note": "Public record; design patent drawing, not a copyrighted photograph. Model match is an inference: the priority date precedes the H2 launch (October 2025), and the full-size proportions and masked face fit the H2 rather than the small R1 of the same year."
+        },
+        "patent_number": "USD1,139,532 S",
+        "credit": "USPTO / Hangzhou Yushu Technology Co., Ltd. (Unitree)"
+      }
+    ]
   },
   {
     "slug": "xpeng-iron",
@@ -3805,20 +4273,15 @@
         }
       },
       "dof": {
-        "value": 60,
+        "value": 76,
         "status": "claimed",
         "source": {
-          "url": "https://cnevpost.com/2024/11/06/xpeng-2024-ai-day/",
-          "quote": "has over 60 joints",
-          "accessed": "2026-09-27",
+          "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "quote": "IRON features 76 degrees of freedom and more than 1,500 tactile sensing points",
+          "accessed": "2026-11-26",
           "media_type": "article",
-          "publisher_type": "independent",
-          "review": {
-            "status": "insufficient",
-            "method": "text",
-            "checked": "2026-09-27",
-            "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
-          }
+          "publisher_type": "official",
+          "published": "2026-11-25"
         }
       },
       "hand_dof": {
@@ -3901,6 +4364,39 @@
         "source_name": "CnEVPost",
         "accessed": "2026-09-27",
         "status": "open"
+      },
+      {
+        "id": "xpeng-iron-public-release-2027-q2",
+        "claim": "IRON official public release; store-assistant training in XPENG retail stores from Q1 2027",
+        "target": "2027-Q2",
+        "made_on": "2026-11-25",
+        "quote": "IRON is scheduled to begin training as a store assistant in XPENG retail stores in Q1 2027",
+        "source_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+        "source_name": "XPENG press release, AI Day 2026",
+        "accessed": "2026-11-26",
+        "status": "open"
+      },
+      {
+        "id": "xpeng-iron-mass-production-2027-01",
+        "claim": "IRON hardware mass production formally begins",
+        "target": "2027-01",
+        "made_on": "2026-11-25",
+        "quote": "hardware mass production will formally begin in January 2027",
+        "source_url": "https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0",
+        "source_name": "Humanoids Daily, XPENG AI Day 2026 report",
+        "accessed": "2026-11-26",
+        "status": "open"
+      },
+      {
+        "id": "xpeng-iron-global-deliveries-2027-h2",
+        "claim": "Global deliveries of Iron begin",
+        "target": "2027-H2",
+        "made_on": "2026-12-01",
+        "quote": "global deliveries of the humanoid robot still scheduled to begin in the second half of 2027",
+        "source_url": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/",
+        "source_name": "CnEVPost, quoting XPeng VP Jacky Gu on Weibo",
+        "accessed": "2026-12-02",
+        "status": "open"
       }
     ],
     "media": [
@@ -3924,9 +4420,19 @@
       "Specs recorded here (178 cm / 70 kg / 60+ joints) are for the original Iron unveiled November 2024. The next-generation Iron shown at 2025 AI Day (Nov 5, 2025) has different hand dexterity: CnEVPost's 2025 coverage states 'a hand with 22 degrees of freedom', while a separate report cited elsewhere put per-hand DOF at 21 and total body DOF at 76 for the 2025 version. Updated full-body height/weight for the 2025 generation were not confirmed by a primary or press source during this session, so the 2024 figures are kept as the current record and the hand-DOF conflict is flagged rather than resolved.",
       "No shipped or independently verified customer deployment was found; XPeng has stated mass production is targeted for end of 2026 with deliveries/showroom deployment planned for 2027, which is a plan, not a shipped or demonstrated-in-production status.",
       "hand_dof (22) and compute (3x Turing chips, 2,250 TOPS) added 2026-09-20 from CnEVPost's 2025-11-05 coverage of the next-generation Iron shown at 2025 AI Day, i.e. a newer generation than the 2024 height/weight/dof figures kept above; per the discrepancy note already on file, a separate report elsewhere put per-hand DOF at 21 (vs. CnEVPost's 22) and total body DOF at 76 for this same 2025 generation -- that conflict is unresolved and CnEVPost's figure is used as the traceable press source. No fixed capability id in data/capabilities.json cleanly matches the 2025 catwalk/runway demonstration (no 'run' aerial-phase gait shown, no dexterous-hand task performed on stage), so no capabilities entry was added for this build.",
-      "locomotion left out (2026-09-21): cnevpost's launch coverage and Humanoids Daily's Shenzhen catwalk-debut article were checked; Humanoids Daily uses \"bipedal robots\" only in a general aside about fascia-layer damping, not as a direct statement about Iron itself, and no other fetched source gave a literal sentence naming Iron's own locomotion. Left out rather than inferred from the catwalk demo footage or the humanoid category."
+      "locomotion left out (2026-09-21): cnevpost's launch coverage and Humanoids Daily's Shenzhen catwalk-debut article were checked; Humanoids Daily uses \"bipedal robots\" only in a general aside about fascia-layer damping, not as a direct statement about Iron itself, and no other fetched source gave a literal sentence naming Iron's own locomotion. Left out rather than inferred from the catwalk demo footage or the humanoid category.",
+      "Battery update (2026-10-29): CnEVPost (https://cnevpost.com/2026/10/28/solid-state-batteries-xpeng-iron-small-batch-production/, accessed 2026-10-29) reports XPeng VP Gu Jie said solid-state batteries for Iron 'had begun rolling off the production line in small batches', with the robot itself still 'ahead of SOP'. Conflicting sources kept side by side: at the November 2025 unveiling XPeng said Iron would use all-solid-state batteries; Jipian Lab (as cited by CnEVPost) reported on 3 September 2026 that the production version would use solid-liquid hybrid (semi-solid-state) batteries. CnEVPost notes the new disclosure 'uses the term \"solid-state battery\" without specifying' which technology, with no energy density or volume figures. No battery spec recorded because the type is unresolved.",
+      "Update 2026-11-26 (XPENG AI Day, 2026-11-25): XPENG's own release (https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174) states 'IRON features 76 degrees of freedom and more than 1,500 tactile sensing points'; dof therefore changes from the earlier 60+ joints (original 2024 Iron, CnEVPost 2024-11-06: 'has over 60 joints') to 76 for the production-intent generation. Height and weight (178 cm / 70 kg) remain the 2024 figures; the new sources give none.",
+      "Hand DOF conflict kept open (2026-11-26): Humanoids Daily (https://www.humanoidsdaily.com/news/xpeng-details-mass-production-iron-humanoid-at-ai-day-2026-confirms-unisex-form-factor-and-vla-3-0) writes 'The 1:1 human-proportioned arms and 21-degree-of-freedom hands feature 375 tactile sensors per hand', while the recorded value 22 comes from CnEVPost 2025-11-05 ('a hand with 22 degrees of freedom'). Both stay on file; hand_dof is not changed.",
+      "Timeline conflict (2026-11-26): XPENG's release gives only 'official public release targeted for Q2 2027' and no mass-production date. Humanoids Daily reports 'hardware mass production will formally begin in January 2027' in the article body, while its company-profile blurb on the same page says mass production and first deliveries target Q4 2026, matching the earlier promise xpeng-iron-mass-production-2026 (still open). Both promises are kept; neither is marked revised. No price announced: Humanoids Daily writes 'Pricing for the hardware, software tiers, and token plans has not yet been announced.'",
+      "Timeline corroboration (2026-11-27): CnEVPost (https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/, accessed 2026-11-27) writes 'Iron will enter hardware mass production in January 2027, begin training as a sales assistant in Xpeng's domestic retail stores in the first quarter, and see its official public release in the second quarter of 2027'. This matches Humanoids Daily's January 2027 mass-production line and conflicts with the earlier 'end of 2026' target (promise xpeng-iron-mass-production-2026, still open) and with Humanoids Daily's profile blurb (Q4 2026); all kept side by side, none chosen.",
+      "Official confirmation (2026-11-30): XPENG's own release 'XPENG Achieves New Milestone in Humanoid Robotics as IRON Brings Human-Centric Intelligence into the Mass Production Era' (https://www.xpeng.com/news/01a22a694384a1e838d68a02a211027c, published 2026-11-25, accessed 2026-11-30) states 'Hardware mass production is planned to begin in January 2027.' and 'IRON is scheduled to begin training as a store assistant in XPENG retail stores in Q1 2027'. This is the primary source for the January 2027 date earlier recorded via Humanoids Daily and CnEVPost; it conflicts with the earlier 'end of 2026' target (promise xpeng-iron-mass-production-2026, still open) and with Humanoids Daily's profile blurb (Q4 2026). All kept side by side, none chosen. No price on the page. Same release: 'automated line is designed to complete one IRON every 2.5 minutes' at full capacity (design target, not output).",
+      "Price report (2026-12-01): BigGo (https://finance.biggo.com/news/765e42c0-c9e3-4199-bc45-4a110b186f79, published 2026-12-01, accessed 2026-12-01) writes 'The IRON will be priced above 300,000 yuan (approximately $45,000)', attributing it to CEO He Xiaopeng's Bloomberg interview. This is a secondary paraphrase of a lower bound, not XPeng's own words or an exact price, so no price_history entry was added (schema requires tracing a claimed value to the manufacturer). It conflicts with the 2026-11-26 note 'Pricing ... has not yet been announced' (Humanoids Daily); both kept, neither chosen. Same article repeats mass production in January 2027 and sales launch in Q2 2027, consistent with promises already on file.",
+      "Export controls (2026-12-02): CnEVPost (https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/, published 2026-12-02, accessed 2026-12-02) reports XPeng VP Jacky Gu saying on Weibo that China's legged-robot export controls (announced 30 November, effective 29 December) 'will not affect complete-unit exports of Iron or its planned product and overseas roll-out timeline'. This is a company statement, not a restriction, so no export_restrictions entry. The H2 2027 global-delivery date is recorded as a promise next to the earlier 2027 promise.",
+      "Height/weight conflict (2026-12-02): CnEVPost (https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/) writes of the November 2025 generation 'Standing 170 cm tall and weighing 62 kg'; Brasil em Folhas (https://brasilemfolhas.com.br/2026/12/xpeng-apresenta-robo-humanoide-capaz-de-preparar-cafe, published 2026-12-01, accessed 2026-12-02) writes 'O robô possui 170 centímetros de altura e pesa 62 quilos.' Neither sentence quotes XPeng directly for these figures. They differ from the recorded 178 cm / 70 kg (original 2024 Iron). Both kept; specs not changed until a manufacturer source is found.",
+      "Price and launch report (accessed 2026-12-04): CarNewsChina (https://carnewschina.com/2026/12/03/xpengs-iron-robot-heads-for-mass-production-in-january-2027, 2026-12-03) writes that CEO He Xiaopeng said 'the company’s humanoid robots will sell for more than 300,000 yuan (44,700 USD) in China'. This is a paraphrased lower bound covering the company's humanoid robots, in line with the BigGo report of 2026-12-01, so price_history stays empty. The same article gives 'Second half of 2027: official launch to commercial customers.' while XPENG's release targets an official public release in Q2 2027; both are kept."
     ],
-    "updated": "2026-09-22",
+    "updated": "2026-12-04",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -4148,6 +4654,48 @@
     }
   },
   {
+    "slug": "arkshel-mx01",
+    "name": "MX01",
+    "manufacturer": {
+      "name": "Arkshel Robotics",
+      "country": "CN",
+      "url": "https://arkshel.com/en/"
+    },
+    "category": "research",
+    "announced": {
+      "date": "2026-07-17",
+      "source": {
+        "url": "https://arkshel.com/en/sys-nd/94.html",
+        "quote": "SHENZHEN, China, July 17, 2026",
+        "accessed": "2026-11-11",
+        "media_type": "article",
+        "publisher_type": "official"
+      }
+    },
+    "specs": {},
+    "price_history": [],
+    "delivery": {
+      "status": "announced-only",
+      "timeline": [
+        {
+          "date": "2026-07-17",
+          "event": "announced",
+          "detail": "The manufacturer unveiled MX01 testing footage. The announcement body is dated 17 July 2026, while the article header was published on 12 August 2026. This establishes a manufacturer announcement and prototype footage, not verified flight, autonomous capability, delivery or customer deployment.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://arkshel.com/en/sys-nd/94.html",
+            "quote": "unveiled testing footage of the Arkshel MX01",
+            "accessed": "2026-11-11",
+            "media_type": "article",
+            "publisher_type": "official"
+          }
+        }
+      ]
+    },
+    "updated": "2026-11-11"
+  },
+  {
     "slug": "1x-neo",
     "name": "Neo",
     "manufacturer": {
@@ -4355,9 +4903,10 @@
     "notes": [
       "As of 2026-09-20, 1X has not published evidence of any consumer unit delivered — only preorder/deposit terms and a 2026 shipping promise. Per this dataset's rules, that keeps delivery.status at claimed, not shipped, regardless of marketing language like \"order today\".",
       "Height was not found stated on 1X's own current page during this build; third-party coverage estimates \"5-foot-6\" but that is not a manufacturer source, so height_cm is omitted here rather than sourced to a secondary outlet.",
-      "charge_time_min, battery_swappable, actuator_torque_nm, and sdk were left out (2026-09-21): 1x.tech/order states only a charge rate (\"6min per hour runtime\", not a single full-charge minutes figure) and does not state swappability, joint torque, or any developer SDK/API."
+      "charge_time_min, battery_swappable, actuator_torque_nm, and sdk were left out (2026-09-21): 1x.tech/order states only a charge rate (\"6min per hour runtime\", not a single full-charge minutes figure) and does not state swappability, joint torque, or any developer SDK/API.",
+      "Weight conflict (accessed 2026-12-05): AI Weekly (https://aiweekly.co/alerts/1xs-neo-humanoid-backflips-on-concrete-in-head-cam-video) writes 'NEO weighs 36 kilograms', while 1X's own page (https://www.1x.tech/discover/neo-home-robot) states 'At just 66 pounds (29.94 kg)'. Both kept; weight_kg stays on the manufacturer figure. The same article reports a 3.6-second head-cam backflip clip shared by CEO Bernt Børnich and says 1X did not disclose how the move was executed; no capability was added from this text report."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-12-05",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -4695,6 +5244,18 @@
             "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
           }
         }
+      },
+      "compute": {
+        "value": "Tesla AI5 chip (planned; announced as reserved for Optimus, not yet confirmed fitted)",
+        "status": "claimed",
+        "source": {
+          "url": "https://teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving",
+          "quote": "It’s going to Optimus. Cars will remain at AI4.",
+          "accessed": "2026-11-25",
+          "published": "2026-11-24",
+          "media_type": "article",
+          "publisher_type": "independent"
+        }
       }
     },
     "price_history": [
@@ -4736,6 +5297,49 @@
             "url": "https://en.wikipedia.org/wiki/Optimus_(robot)",
             "quote": "April 2026: Production lines being installed in Fremont; full-scale manufacturing targeted for 2027",
             "accessed": "2026-09-20"
+          }
+        },
+        {
+          "date": "2026-10-22",
+          "event": "volume-estimate",
+          "detail": "Tesla's Q3 2026 shareholder letter says Optimus now comes off the high-volume Fremont line and calls these the first production-quality bots; no external customer delivery is evidenced.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://www.teslarati.com/tesla-optimus-hands-22-degrees-of-freedom-upgrade-2024/",
+            "quote": "“The bots coming off this line are the first production-quality bots that we have manufactured,” Tesla wrote in its third quarter shareholder letter",
+            "accessed": "2026-10-24",
+            "published": "2026-10-23",
+            "media_type": "article",
+            "publisher_type": "independent"
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "event": "volume-estimate",
+          "detail": "At the 2026 shareholder meeting Musk says Tesla is starting to bring up the Fremont Optimus line, ultimately intended for a million units a year. A capacity goal, not produced or delivered units.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+            "quote": "We're starting to bring up the the the line in Fremont, uh which ultimately is intended to be a million units a year.",
+            "accessed": "2026-12-04",
+            "published": "2026-12-03",
+            "media_type": "article",
+            "publisher_type": "independent"
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "event": "volume-estimate",
+          "detail": "Tesla posts on X that the Fremont Optimus line is installed and commissioned, rated at 1M per year, with a 10M per year Texas factory in progress. A capacity claim, not produced or delivered units.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html",
+            "quote": "Optimus line at Fremont Factory is installed & commissioned (1M/year). Texas factory for 10M/year is in progress, too.",
+            "accessed": "2026-12-08",
+            "published": "2026-12-07"
           }
         }
       ]
@@ -4784,6 +5388,39 @@
         "source_url": "https://evwire.com/p/tesla-tsla-q1-2026-earnings-call-full-transcript",
         "source_name": "Tesla Q1 2026 earnings call transcript",
         "accessed": "2026-09-27",
+        "status": "open"
+      },
+      {
+        "id": "tesla-optimus-household-chores-2028",
+        "claim": "Optimus capable of household chores such as taking out the trash and putting away dishes (Musk, in about 12 to 18 months)",
+        "target": "2028-05",
+        "made_on": "2026-11-18",
+        "quote": "So, I think Optimus will be capable of doing the things you described in about 12 to 18 months.",
+        "source_url": "https://finance.yahoo.com/technology/ai/articles/musk-says-optimus-dishes-within-223752612.html",
+        "source_name": "Yahoo Finance (Musk at TomorrowX, 2026-11-18, per session transcript)",
+        "accessed": "2026-11-20",
+        "status": "open"
+      },
+      {
+        "id": "tesla-optimus-obtainable-2027",
+        "claim": "Optimus obtainable in about a year (Musk's answer to friends asking when they can have one)",
+        "target": "2027-12",
+        "made_on": "2026-12-03",
+        "quote": "And I'm like, \"Well, um, probably in about a year.\"",
+        "source_url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
+        "source_name": "Yahoo Finance video transcript (Musk, Tesla 2026 annual shareholder meeting)",
+        "accessed": "2026-12-04",
+        "status": "open"
+      },
+      {
+        "id": "tesla-optimus-useful-at-scale-2027-q4",
+        "claim": "A very useful Optimus, made at scale, in roughly Q4 2027",
+        "target": "2027-Q4",
+        "made_on": "2026-12-03",
+        "quote": "a very useful robot and one that is made at scale in roughly Q4 of next year.",
+        "source_url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "source_name": "Humanoids Daily (Musk, Tesla 2026 annual shareholder meeting)",
+        "accessed": "2026-12-04",
         "status": "open"
       }
     ],
@@ -4853,6 +5490,21 @@
         "credit": "Photo: Benjamin Ceci, CC0"
       },
       {
+        "type": "photo",
+        "file": "media/tesla-optimus/optimus-stockholm-2024.jpg",
+        "caption": "Two Optimus display units in Stockholm, May 2024.",
+        "source": {
+          "url": "https://commons.wikimedia.org/wiki/File:StockholmOptimus01.jpg",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "other",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:StockholmOptimus01.jpg",
+          "note": "Released into the public domain by its author, Ulf Klingström (Commons user Ulkl), 2024-05-13, via Wikimedia Commons; the public-domain statement is on the linked file page. Resized for the web."
+        },
+        "credit": "Photo: Ulf Klingström, public domain"
+      },
+      {
         "type": "patent",
         "file": "media/tesla-optimus/optimus-hand-patent-wo2024073138.png",
         "caption": "Front view of Tesla's underactuated cable-driven robot hand, FIG. 2 from WO 2024/073138 A1.",
@@ -4876,9 +5528,16 @@
       "The teleoperation-shown capability documents the well-publicized fact that at least some We, Robot (Oct 2024) Optimus units were human-operated; this does not establish the current DOF or autonomy of any other demonstrated Optimus capability, which remain separately unsourced for autonomy.",
       "order_type is recorded as 'none' as of 2026-09-21: Musk's $30,000 figure (Q1 2026 earnings call) is a future price estimate, not a current cart/waitlist/preorder offer, and no tesla.com storefront or order page for Optimus was located.",
       "actuator_torque_nm, battery_wh, battery_swappable, charge_time_min, sdk, and warranty were left out of this update (2026-09-21): tesla.com/AI and Tesla's investor pages remained unreachable (HTTP 403), and secondary blogs repeating 2022 AI Day actuator numbers (20/110/180 Nm rotary reducers) could not be traced to a literal, directly quotable Tesla or Wikipedia passage during this pass.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Optimus -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Optimus -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Q3 2026 (accessed 2026-10-24): connect.ro (23 Oct 2026) paraphrases Musk on the Q3 call as saying external customer deliveries would start toward the end of 2027 ('Tesla va începe livrarea roboților umanoizi Optimus către clienți externi spre sfârșitul anului 2027'). This is a secondary paraphrase without a direct Musk quote, so no promise or delivery event was recorded; trace it to the call transcript before adding. Teslarati (2026-10-23) quotes Tesla's Q3 letter on production-quality bots; no customer delivery is evidenced.",
+      "2026-11-20: Musk's 12-18 month answer (TomorrowX, 2026-11-18) is a capability goal, not a ship date; target recorded as the upper bound (2028-05). The same article says Tesla still expects first outside deliveries around end of 2027 as its own paraphrase, without a Musk quote, so no delivery event or promise was recorded for that.",
+      "2026-11-25: Musk (X post, 2026-11-22, via Teslarati 2026-11-24) says the AI5 chip goes to Optimus while cars remain on AI4. Recorded as a claimed, planned compute platform; no source states which Optimus unit or version carries AI5 or when. JPMorgan's estimate of ~2,000 Optimus units/week (biggo, 2026-11-23) is an analyst projection, not a Tesla claim, and was not recorded.",
+      "Shareholder meeting 2026-12-03 (accessed 2026-12-04): the Yahoo Finance transcript (https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html) has Musk answering friends who ask when they can have an Optimus with 'probably in about a year'. Fakti (https://fakti.bg/en/technozone/1107532-musk-announces-new-timelines-for-robotaxis-optimus-humanoid-and-tesla-chips) instead writes 'Customers will probably be able to get Optimus in about a year'. Both kept; the transcript wording is used for the promise, whose target (2027-12) is derived from 'about a year'. No price, order channel or first delivery date was given, so order_type and price_history are unchanged.",
+      "AI5 timing (accessed 2026-12-05): 24/7 Wall St. via Yahoo Finance (https://finance.yahoo.com/technology/ai/articles/musk-says-tesla-ai5-chip-173457562.html) quotes Musk at the 2026-12-03 shareholder meeting: 'our AI5 chip, which hopefully reaches volume production in Q2 next year.' The article adds, as its own paraphrase of the Q3 call, that management expected AI5 in Optimus around April 2027. This is a hedged chip-production date, not evidence that any Optimus unit carries AI5, so the compute value is unchanged.",
+      "Record cleanup (2026-12-05): two duplicate promise entries added on 2026-12-04 were removed (a repeated id tesla-optimus-useful-at-scale-2027-q4, and tesla-optimus-available-to-musk-friends-2027, which repeats the 'about a year' statement already tracked as tesla-optimus-obtainable-2027).",
+      "Fremont line status (accessed 2026-12-08), both kept: Yahoo Finance (https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html, 2026-12-07) quotes a Tesla X post saying the line is 'installed & commissioned (1M/year)', while the 2026-12-03 shareholder-meeting entry has Musk saying Tesla is starting to bring up that line. The 2026-12-03 date of the new entry is the date of the linked X post (https://x.com/Tesla/status/2128604987131605373), derived from its post ID. Neither source gives an actual output figure."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-12-08",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -4919,7 +5578,41 @@
         "accessed": "2026-09-20"
       }
     },
-    "specs": {},
+    "specs": {
+      "height_cm": {
+        "value": 173,
+        "status": "claimed",
+        "source": {
+          "url": "https://persona.ai",
+          "quote": "TARGET HEIGHT 5'8\" 173 CM",
+          "accessed": "2026-12-05",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      },
+      "weight_kg": {
+        "value": 95,
+        "status": "claimed",
+        "source": {
+          "url": "https://persona.ai",
+          "quote": "TARGET WEIGHT 95 KG 209 LBS",
+          "accessed": "2026-12-05",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      },
+      "payload_kg": {
+        "value": 30,
+        "status": "claimed",
+        "source": {
+          "url": "https://persona.ai",
+          "quote": "TARGET PAYLOAD 30 KG 66 LBS",
+          "accessed": "2026-12-05",
+          "media_type": "documentation",
+          "publisher_type": "official"
+        }
+      }
+    },
     "order_type": {
       "value": "quote",
       "status": "claimed",
@@ -5031,9 +5724,10 @@
       "A later RoboHorizon report (2025-12-31) describes a $42M pre-seed round for Persona AI's humanoid welding bot, which appears inconsistent with (or a follow-on close to) the $27M pre-seed reported in May 2025 by The Robot Report; both figures are recorded here as a discrepancy rather than resolved. See https://robohorizon.com/en-us/news/2025/12/persona-ai-unveils-humanoid-bot-with-42m-to-weld-in-shipyards/ (accessed 2026-09-20).",
       "No named-customer unit with an invoice, serial number, or independent unboxing was found; the HD Hyundai relationship is a signed deployment agreement/MOU with initial delivery 'expected' within 18 months of May 2025, not a completed shipment. delivery.status is set to 'demonstrated' on the strength of the on-site Houston welding-robot deployment (RobotAIGeek, Jul 2026), not 'shipped'.",
       "No public price has been found for Gen 1; Persona AI operates a robotics-as-a-service model without published unit pricing, so price_history is left empty.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Gen 1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Gen 1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Target specs (accessed 2026-12-05): persona.ai now publishes figures for 'The Persona AI Humanoid': 'TARGET HEIGHT 5'8\" 173 CM', 'TARGET WEIGHT 95 KG 209 LBS', 'TARGET PAYLOAD 30 KG 66 LBS' and 'TARGET REACH 1 M'. These are design targets, not measured values of a built unit, and the page does not use the name 'Gen 1'. This supersedes the earlier note that persona.ai publishes no numeric specs. Press figures differ (RobotAIGeek, Jul 2026: '175cm, 85kg'; other aggregators: 175 cm / 70 kg); all are kept on file. The same page shows an IP65 mark and operating limits of -20°C to 55°C."
     ],
-    "updated": "2026-09-30",
+    "updated": "2026-12-05",
     "simulation": {
       "review": {
         "status": "not_confirmed",
@@ -5919,9 +6613,10 @@
       "Shipped-bar research (2026-09-20): Bipedal GmbH (Cologne, Germany) is Booster Robotics' EU distributor and has both a promotional blog post (\"Der neue BoosterT1 ist endlich da\", 2025-02-09, using manufacturer product photos, not delivery photos) and its own YouTube tutorial series (\"Booster Robotic T1 How to start\") showing a physical unit. A distributor's own stock unit is not a first customer delivery in the RoboCup-team sense the task asked about, and no RoboCup team's own channel showing a specific received T1 with invoice/serial/customs was found in this pass. Independent buyer unboxings exist on YouTube (e.g. \"Unboxing & Getting Started with Booster T1\" by Generation Robots, a French robotics reseller) but again show a reseller's demo unit, not a clearly named end-customer delivery. Not upgraded to shipped.",
       "T1 usage for the RoboCup 2025 AdultSize win is separately confirmed by chinadaily.com.cn (\"Tsinghua dominated the competition using Chinese-developed Booster T1 robots\", accessed 2026-09-21); the 5-3 scoreline itself is the CGTN photo caption cited in the result source above.",
       "battery_wh, battery_swappable and charge_time_min omitted (2026-09-21): booster.tech/booster-t1/ states only 'Battery: 10.5Ah' with no voltage figure, so Wh cannot be derived, and neither swappability nor charge time is stated on the primary page.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for T1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for T1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Reseller lead time (2026-12-15 scan): Generation Robots, the EU distributor already cited for the price, lists \"Delivery within 4 to 6 weeks\" for the Standard Version (url https://www.generationrobots.com/en/404278-booster-t1-humanoid-robot.html, accessed 2026-12-15). A reseller stock/lead-time statement for an orderable unit; it is not a first-customer delivery, so no timeline event or shipped upgrade was made."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-12-15",
     "results": [
       {
         "event": "robocup-2025-humanoid-adultsize",
@@ -6274,6 +6969,22 @@
             "accessed": "2026-09-20"
           },
           "sector": "automotive"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "volume-estimate",
+          "detail": "Ad-hoc-news (boerse-global.de), 2026-12-17, reports a tender-notice award to UBTech of a 159 million RMB order for Walker S2 robots for a data-collection center in Zigong, with delivery expected as early as December. An order and expected delivery is a claim, not receipt by a named customer; no unit quantity is stated.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/ubtech-robotics-lands-two-humanoid-orders-worth-over-200-million-rmb-as-beijing-sets-robot-coding/70683545",
+            "quote": "a 159 million RMB order for Walker S2 robots destined for a data-collection center in Zigong, with delivery expected as early as December",
+            "accessed": "2026-12-18",
+            "published": "2026-12-17",
+            "media_type": "article",
+            "publisher_type": "independent"
+          },
+          "sector": "other"
         }
       ]
     },
@@ -6307,9 +7018,10 @@
       "Weight could not be confirmed from any source checked; third-party aggregators disagree (43-77 kg depending on battery configuration), so it is omitted rather than guessed.",
       "The November 2025 mass-production/delivery announcement is UBTech's own press release (claimed-level evidence per schema); it names deployment partners but the fetched text contains no photo, serial number, or independent verification of a specific customer's unit, so delivery.status stays 'claimed' rather than 'shipped'.",
       "Shipped-bar re-check (2026-09-20), applying this site's actual rule (named customer + image via the customer's own or an independent channel; invoice/serial/unboxing/customs are alternatives, not an added requirement, so the earlier note requiring both was too strict and is superseded by this one): UBTech's own PR Newswire release (Nov 2025) names BYD, Foxconn, Geely, Zeekr, Audi-FAW etc. only as order sources/collaborators, with no photo tied to a specific customer's unit. The one strong independent-channel match found -- SCMP's photographed, on-the-record coverage of a Zeekr Ningbo deployment (published 2025-03-03, https://www.scmp.com/tech/tech-trends/article/3300872/) -- explicitly names the model as 'Walker S1', not Walker S2 (Walker S2 was announced later, 2025-07-23), so it is evidence for a different generation and does not carry this record to shipped. No named customer with photographic evidence of a specific Walker S2 unit (as opposed to S1/S Lite) was found via customer or independent channels. Remains claimed, not shipped.",
-      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Walker S2 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly."
+      "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Walker S2 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
+      "Japan distribution (2026-12-12): Bitcoin Japan reports an exclusive agreement for UBTECH products in Japan, covering Walker S2 among six models; this is a distribution contract, not a delivery. The first model to be brought to Japan is Walker C1, not Walker S2. Source https://robotstart.info/article/2026/12/11/382725.html (published 2026-12-11), quote: \"UBTECH製品の日本国内における独占販売契約を締結した\"; \"最初の機種をWalker C1とし\"."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-12-18",
     "order_type": {
       "value": "quote",
       "status": "claimed",
@@ -6340,6 +7052,66 @@
         "reason": "Targeted actuator searches did not confirm an exact-variant architecture claim for this record; this does not mean none exists."
       },
       "groups": []
-    }
+    },
+    "media": [
+      {
+        "type": "patent",
+        "file": "media/ubtech-walker-s2/usd1137349-fig1.png",
+        "caption": "FIG. 1 from UBTech's US design patent for the Walker S2 humanoid (published 28 July 2026).",
+        "source": {
+          "url": "https://patents.google.com/patent/USD1137349S1/en",
+          "accessed": "2026-11-20"
+        },
+        "license": {
+          "name": "USPTO design patent",
+          "terms_url": "https://www.uspto.gov/patents/basics/types-patent-applications/design-patent-application",
+          "note": "Public record; design patent drawing, not a copyrighted photograph. Model match: the Chinese priority filing CN309588579S is titled 'Humanoid robot (Walker S2)'."
+        },
+        "patent_number": "USD1,137,349 S",
+        "credit": "USPTO / UBTech Robotics Corp Ltd"
+      }
+    ]
+  },
+  {
+    "slug": "iono-workmate",
+    "name": "WORKMATE",
+    "manufacturer": {
+      "name": "IONO Robotics",
+      "country": "AT",
+      "url": "https://www.iono.tech"
+    },
+    "category": "industrial",
+    "announced": {
+      "date": "2026-05-26",
+      "source": {
+        "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+        "quote": "Yesterday, the Linz-based company publicly presented its humanoid robot “WORKMATE”",
+        "accessed": "2026-11-09",
+        "media_type": "article",
+        "publisher_type": "official"
+      }
+    },
+    "specs": {},
+    "price_history": [],
+    "delivery": {
+      "status": "announced-only",
+      "timeline": [
+        {
+          "date": "2026-05-26",
+          "event": "announced",
+          "detail": "IONO’s 27 May 2026 release dates WORKMATE’s first public presentation in Linz to the previous day, 26 May.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://www.iono.tech/press/austrian-humanoid-robot-%E2%80%9Cworkmate%E2%80%9D-presented-publicly-for-the-first-time",
+            "quote": "Yesterday, the Linz-based company publicly presented its humanoid robot “WORKMATE”",
+            "accessed": "2026-11-09",
+            "media_type": "article",
+            "publisher_type": "official"
+          }
+        }
+      ]
+    },
+    "updated": "2026-11-09"
   }
 ]
