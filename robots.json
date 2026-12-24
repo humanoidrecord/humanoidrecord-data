@@ -213,7 +213,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "169 cm",
-          "accessed": "2026-09-20"
+          "accessed": "2026-09-20",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "weight_kg": {
@@ -222,7 +223,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "69 kg",
-          "accessed": "2026-09-20"
+          "accessed": "2026-09-20",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "dof": {
@@ -239,7 +241,8 @@
             "method": "text",
             "checked": "2026-09-27",
             "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
-          }
+          },
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "battery_runtime_min": {
@@ -248,7 +251,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "2 h Support battery swapping",
-          "accessed": "2026-09-20"
+          "accessed": "2026-09-20",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "actuator_torque_nm": {
@@ -265,7 +269,8 @@
             "method": "text",
             "checked": "2026-09-27",
             "reason": "The reviewed source did not establish both the exact recorded value and the concrete robot variant for this specification."
-          }
+          },
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "battery_wh": {
@@ -274,7 +279,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "Battery 700 wh",
-          "accessed": "2026-09-21"
+          "accessed": "2026-09-21",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "battery_swappable": {
@@ -283,7 +289,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "Runtime 2 h Support battery swapping",
-          "accessed": "2026-09-21"
+          "accessed": "2026-09-21",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       },
       "locomotion": {
@@ -292,7 +299,8 @@
         "source": {
           "url": "https://www.agibot.com/products/A2",
           "quote": "Autonomous Mobility and Reliable Walking",
-          "accessed": "2026-09-21"
+          "accessed": "2026-09-21",
+          "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
         }
       }
     },
@@ -343,8 +351,9 @@
       "status": "claimed",
       "source": {
         "url": "https://www.agibot.com/products/A2",
-        "quote": "for business inquiries. Contact us",
-        "accessed": "2026-09-21"
+        "quote": "Contact us Professional Product Introduction & One-on-One Customized Service",
+        "accessed": "2026-12-24",
+        "archive": "https://web.archive.org/web/20261015013529/https://www.agibot.com/products/A2"
       }
     },
     "notes": [
@@ -353,9 +362,10 @@
       "Walking speed (3.3 m/s) and payload (15 kg) are widely repeated by secondary outlets (e.g. RoboZaps, Aparobot) citing the August 2024 launch event, but were not found on a page directly attributable to the manufacturer during this build, so they are omitted here rather than sourced to a non-manufacturer repeat of the claim.",
       "No manufacturer or press source with a named customer and delivery evidence (invoice, serial number, unboxing, customs record) was found during this build; AgiBot separately claims a '5,000th mass-produced humanoid robot' milestone across its whole product line (PR Newswire, 2026), but that figure is not broken out by model, so delivery status here stays 'claimed' rather than 'shipped'.",
       "AgiBot's own product page (agibot.com/products/A2) does not list a price; no primary price source was found during this build, so price_history is left empty rather than using third-party reseller prices (e.g. Top3DShop, RoboZaps).",
-      "Capabilities research (2026-09-20): AgiBot's own product page (agibot.com/products/A2, accessed 2026-09-20) lists a 'Dexterous Hand', 'Force/Torque Sensors' and 'L4-level autonomous mobility' among the A2's features, and separately advertises 'ActionGPT' for 'natural movement generation ... for task execution'. These are manufacturer capability claims, but the page gives no hand DOF number, no video/demo link, and no description of a specific demonstrated task (e.g. a bimanual grasp or a stair climb) that would satisfy this schema's 'demonstrated' bar or match a fixed capability id with confidence. Reseller/aggregator pages (Top3DShop, Americansatellite) repeat a 19-DOF dexterous hand figure and stair/curb navigation claims, but do not trace these to a primary AgiBot source. No capabilities entry was added for this build rather than recording an under-sourced claim; this should be revisited if a primary AgiBot demo video or spec page with DOF figures surfaces."
+      "Capabilities research (2026-09-20): AgiBot's own product page (agibot.com/products/A2, accessed 2026-09-20) lists a 'Dexterous Hand', 'Force/Torque Sensors' and 'L4-level autonomous mobility' among the A2's features, and separately advertises 'ActionGPT' for 'natural movement generation ... for task execution'. These are manufacturer capability claims, but the page gives no hand DOF number, no video/demo link, and no description of a specific demonstrated task (e.g. a bimanual grasp or a stair climb) that would satisfy this schema's 'demonstrated' bar or match a fixed capability id with confidence. Reseller/aggregator pages (Top3DShop, Americansatellite) repeat a 19-DOF dexterous hand figure and stair/curb navigation claims, but do not trace these to a primary AgiBot source. No capabilities entry was added for this build rather than recording an under-sourced claim; this should be revisited if a primary AgiBot demo video or spec page with DOF figures surfaces.",
+      "Source page withdrawn (checked 2026-12-24): agibot.com/products/A2 returns HTTP 404; the Wayback Machine shows it live until 2026-11-12 and 404 from 2026-11-20. All A2 quotes were re-checked against the archived copy of 2026-10-15 (linked as archive on each source). The order_type quote was corrected to the literal contact-form text; the earlier quote \"for business inquiries\" misread a sentence about the robot's reception role. AgiBot now lists A2 Ultra and A2 Lite as separate products with different specifications (A2 Ultra: peak knee torque 270 N·m, 14.4 Ah battery); those are not used for this record."
     ],
-    "updated": "2026-09-21",
+    "updated": "2026-12-24",
     "simulation": {
       "review": {
         "status": "not_confirmed",
