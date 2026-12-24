@@ -72,6 +72,21 @@
           "accessed": "2026-09-20"
         },
         "sector": "automotive"
+      },
+      {
+        "date": "2026-12-22",
+        "event": "volume-estimate",
+        "detail": "Figure says 400 of its robots run in The Loop, its own research facility for real-world reinforcement learning. This is an internal fleet, not a customer delivery. Figure's article text does not name the model; Martin Cid Magazine identifies the robots as Figure 03 (see notes).",
+        "quantity_min": 400,
+        "quantity_max": null,
+        "source": {
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "quote": "Inside The Loop, 400 Figure robots work around the clock at home-style sink and dishwasher stations, learning from their own trial and error.",
+          "accessed": "2026-12-24",
+          "publisher_type": "official",
+          "media_type": "article",
+          "published": "2026-12-22"
+        }
       }
     ],
     "evidence": [
@@ -156,9 +171,10 @@
     "Shipped bar: BMW’s own dated photo captions identify a Figure 03 at Plant Spartanburg, and Figure says the model arrived in Hall 52 for a logistics demonstration. This supports exact-model presence at a named customer, but no exact delivery day, sale, transfer of title, quantity, or scaled operation.",
     "The general introduction timeline event has no sector; the first-demo event retains its automotive sector. No exact first-customer-delivery event is asserted.",
     "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Figure 03 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
-    "Production volume claim (2026-11-01): BigGo Finance (https://finance.biggo.com/news/5a814ee6-4d28-46cd-9053-dbcbf9fcab80, published 2026-10-31), summarising a Figure all-hands video, writes: 'cumulative output reached 1,000 units this summer'. Secondary report of a manufacturer claim; output, not deliveries or customer placements; no exact date, so no volume-estimate timeline event and delivery.status unchanged. The same article says Figure 04 completed design lock; Figure 04 is not in the dataset."
+    "Production volume claim (2026-11-01): BigGo Finance (https://finance.biggo.com/news/5a814ee6-4d28-46cd-9053-dbcbf9fcab80, published 2026-10-31), summarising a Figure all-hands video, writes: 'cumulative output reached 1,000 units this summer'. Secondary report of a manufacturer claim; output, not deliveries or customer placements; no exact date, so no volume-estimate timeline event and delivery.status unchanged. The same article says Figure 04 completed design lock; Figure 04 is not in the dataset.",
+    "The Loop (accessed 2026-12-24): Figure's announcement (https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) speaks of '400 Figure robots' without naming the model in its text. The model identification comes from Martin Cid Magazine (https://martincid.com/technology-sv/figure-ai-the-loop-400-humanoid-robots-dishwasher-training, 2026-12-23): 'The robots in The Loop are the Figure 03 model, which stands 5 feet 8 inches (1.73 meters) tall.'"
   ],
-  "updated": "2026-10-04",
+  "updated": "2026-12-24",
   "media": [
     {
       "type": "patent",
