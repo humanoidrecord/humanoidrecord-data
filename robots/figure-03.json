@@ -129,6 +129,26 @@
             "reason": "Manufacturer primary account supports arrival and demonstration at named customer, not exact handover day or sale."
           }
         }
+      },
+      {
+        "kind": "pilot",
+        "customer": "BMW Group",
+        "detail": "BMW told Forbes the Figure 03 project at Spartanburg was a non-production test with two or three robots, that it has ended and that no Figure robots currently operate at the plant. The date the test ended is not stated.",
+        "source": {
+          "url": "https://www.forbes.com.au/news/innovation/brett-adcock-net-worth-figure-ai-humanoid-robots/",
+          "quote": "The carmaker tells Forbes that the project was a non-production test involving two or three robots. Now that it has ended, no Figure robots currently operate at the plant.",
+          "accessed": "2026-12-28",
+          "media_type": "article",
+          "publisher_type": "independent",
+          "published": "2026-10-07",
+          "variant": "Figure 03",
+          "review": {
+            "status": "supported",
+            "method": "text",
+            "checked": "2026-12-28",
+            "reason": "Forbes (Australian edition) reports BMW's statement about the June 2026 return to Spartanburg, the Figure 03 project."
+          }
+        }
       }
     ]
   },
@@ -172,9 +192,10 @@
     "The general introduction timeline event has no sector; the first-demo event retains its automotive sector. No exact first-customer-delivery event is asserted.",
     "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for Figure 03 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
     "Production volume claim (2026-11-01): BigGo Finance (https://finance.biggo.com/news/5a814ee6-4d28-46cd-9053-dbcbf9fcab80, published 2026-10-31), summarising a Figure all-hands video, writes: 'cumulative output reached 1,000 units this summer'. Secondary report of a manufacturer claim; output, not deliveries or customer placements; no exact date, so no volume-estimate timeline event and delivery.status unchanged. The same article says Figure 04 completed design lock; Figure 04 is not in the dataset.",
-    "The Loop (accessed 2026-12-24): Figure's announcement (https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) speaks of '400 Figure robots' without naming the model in its text. The model identification comes from Martin Cid Magazine (https://martincid.com/technology-sv/figure-ai-the-loop-400-humanoid-robots-dishwasher-training, 2026-12-23): 'The robots in The Loop are the Figure 03 model, which stands 5 feet 8 inches (1.73 meters) tall.'"
+    "The Loop (accessed 2026-12-24): Figure's announcement (https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) speaks of '400 Figure robots' without naming the model in its text. The model identification comes from Martin Cid Magazine (https://martincid.com/technology-sv/figure-ai-the-loop-400-humanoid-robots-dishwasher-training, 2026-12-23): 'The robots in The Loop are the Figure 03 model, which stands 5 feet 8 inches (1.73 meters) tall.'",
+    "BMW test ended (accessed 2026-12-28): Forbes (https://www.forbes.com.au/news/innovation/brett-adcock-net-worth-figure-ai-humanoid-robots/, 2026-10-07) reports BMW calling the Spartanburg project a non-production test with two or three robots that has ended. In the same article Figure CEO Brett Adcock says he thinks \"six or eight\" Figure robots are onsite. Both accounts are kept. BMW also says the two companies continue to collaborate on evaluating humanoid robots."
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "media": [
     {
       "type": "patent",
