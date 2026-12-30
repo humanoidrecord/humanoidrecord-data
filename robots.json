@@ -4951,14 +4951,11 @@
             "quote": "first orders shipping to consumer homes in 2026",
             "accessed": "2026-09-20"
           }
-        },
+        }
+      ],
+      "evidence": [
         {
-          "date": "2026-12-29",
-          "event": "first-customer-delivery",
-          "detail": "1X announced that the first NEO units shipped in December 2026 to pre-order holders among friends and family of the company, in the San Francisco Bay Area. Date is that of the announcement; no delivery day, recipient name or quantity was published.",
-          "quantity_min": null,
-          "quantity_max": null,
-          "sector": "consumer",
+          "detail": "1X states in its update of 29 December 2026 that the first NEO units shipped to pre-order holders among friends and family of the company that month, in the San Francisco Bay Area. This is the manufacturer’s own statement: it names no recipient and gives no delivery day or quantity, so it does not support shipped status or a timeline date.",
           "source": {
             "url": "https://www.1x.tech/discover/1x-2026-update",
             "quote": "This month those first deliveries went to Friends & Family of the company.",
