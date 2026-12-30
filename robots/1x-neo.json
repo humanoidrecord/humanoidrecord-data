@@ -78,6 +78,19 @@
         "quote": "a bipedal humanoid designed for home use",
         "accessed": "2026-09-21"
       }
+    },
+    "tactile_skin": {
+      "value": true,
+      "status": "claimed",
+      "source": {
+        "url": "https://www.1x.tech/discover/1x-2026-update",
+        "quote": "We built a production 25 DoF hand with full-force control and tactile sensing that can feel pressure and slip.",
+        "accessed": "2026-12-30",
+        "published": "2026-12-29",
+        "media_type": "article",
+        "publisher_type": "official",
+        "variant": "Neo"
+      }
     }
   },
   "price_history": [
@@ -133,6 +146,23 @@
           "quote": "first orders shipping to consumer homes in 2026",
           "accessed": "2026-09-20"
         }
+      },
+      {
+        "date": "2026-12-29",
+        "event": "first-customer-delivery",
+        "detail": "1X announced that the first NEO units shipped in December 2026 to pre-order holders among friends and family of the company, in the San Francisco Bay Area. Date is that of the announcement; no delivery day, recipient name or quantity was published.",
+        "quantity_min": null,
+        "quantity_max": null,
+        "sector": "consumer",
+        "source": {
+          "url": "https://www.1x.tech/discover/1x-2026-update",
+          "quote": "This month those first deliveries went to Friends & Family of the company.",
+          "accessed": "2026-12-30",
+          "published": "2026-12-29",
+          "media_type": "article",
+          "publisher_type": "official",
+          "variant": "Neo"
+        }
       }
     ]
   },
@@ -157,6 +187,17 @@
       "source_url": "https://www.therobotreport.com/1x-announces-pre-order-launch-neo-humanoid-robot/",
       "source_name": "The Robot Report",
       "accessed": "2026-09-27",
+      "status": "open"
+    },
+    {
+      "id": "1x-neo-developer-deliveries-2027",
+      "claim": "NEO deliveries to developers start",
+      "target": "2027",
+      "made_on": "2026-12-29",
+      "quote": "Deliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone.",
+      "source_url": "https://www.1x.tech/discover/1x-delivery-update",
+      "source_name": "1X Delivery Update",
+      "accessed": "2026-12-30",
       "status": "open"
     }
   ],
@@ -207,9 +248,12 @@
     "As of 2026-09-20, 1X has not published evidence of any consumer unit delivered — only preorder/deposit terms and a 2026 shipping promise. Per this dataset's rules, that keeps delivery.status at claimed, not shipped, regardless of marketing language like \"order today\".",
     "Height was not found stated on 1X's own current page during this build; third-party coverage estimates \"5-foot-6\" but that is not a manufacturer source, so height_cm is omitted here rather than sourced to a secondary outlet.",
     "charge_time_min, battery_swappable, actuator_torque_nm, and sdk were left out (2026-09-21): 1x.tech/order states only a charge rate (\"6min per hour runtime\", not a single full-charge minutes figure) and does not state swappability, joint torque, or any developer SDK/API.",
-    "Weight conflict (accessed 2026-12-05): AI Weekly (https://aiweekly.co/alerts/1xs-neo-humanoid-backflips-on-concrete-in-head-cam-video) writes 'NEO weighs 36 kilograms', while 1X's own page (https://www.1x.tech/discover/neo-home-robot) states 'At just 66 pounds (29.94 kg)'. Both kept; weight_kg stays on the manufacturer figure. The same article reports a 3.6-second head-cam backflip clip shared by CEO Bernt Børnich and says 1X did not disclose how the move was executed; no capability was added from this text report."
+    "Weight conflict (accessed 2026-12-05): AI Weekly (https://aiweekly.co/alerts/1xs-neo-humanoid-backflips-on-concrete-in-head-cam-video) writes 'NEO weighs 36 kilograms', while 1X's own page (https://www.1x.tech/discover/neo-home-robot) states 'At just 66 pounds (29.94 kg)'. Both kept; weight_kg stays on the manufacturer figure. The same article reports a 3.6-second head-cam backflip clip shared by CEO Bernt Børnich and says 1X did not disclose how the move was executed; no capability was added from this text report.",
+    "Delivery update (accessed 2026-12-30): 1X (https://www.1x.tech/discover/1x-delivery-update, 2026-12-29) says the first deliveries went to friends and family who hold pre-orders, developers follow from 2027, and for everyone else the timeline is still 'to be shared'. This is the manufacturer's own statement without a named recipient, so delivery.status stays claimed, not shipped. Promise 1x-neo-us-delivery-2026 (first orders shipping to consumer homes in 2026) is left open: whether friends-and-family units satisfy it needs an editorial decision.",
+    "Autonomy (accessed 2026-12-30): the same 1X delivery update states that as of December 2026 'the full product experience runs entirely autonomously' and that remote operation is no longer a core part of the product. This is a manufacturer claim; the earlier teleoperation capability entry reflects the 2025 reporting.",
+    "Hand DOF (accessed 2026-12-30): 1X's hand announcement (https://www.1x.tech/discover/neos-hands, 2026-07-09) states '25 degrees of freedom (22 fully actuated DoF in the fingers and palm, plus 3 at the wrist)' and the 2026-12-29 update speaks of a 25 DoF hand. hand_dof stays 22 (fingers and palm, without the wrist)."
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-30",
   "simulation": {
     "review": {
       "status": "not_confirmed",
