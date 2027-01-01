@@ -5490,6 +5490,24 @@
             "accessed": "2026-12-08",
             "published": "2026-12-07"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "event": "announced",
+          "detail": "Tesla shows Optimus Gen 3 for the first time, in a video posted on X. Tesla says the robots act autonomously; no specs, price or delivery date are given.",
+          "quantity_min": null,
+          "quantity_max": null,
+          "source": {
+            "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+            "quote": "Tesla has shown Optimus Gen 3 for the first time, in a video of robots playing soccer, carrying a sofa and sorting groceries. It says everything is autonomous, but gives no specs, price or delivery date.",
+            "accessed": "2027-01-01",
+            "media_type": "unknown",
+            "publisher_type": "unknown",
+            "review": {
+              "status": "unreviewed",
+              "method": "text"
+            }
+          }
         }
       ]
     },
@@ -5684,9 +5702,10 @@
       "Shareholder meeting 2026-12-03 (accessed 2026-12-04): the Yahoo Finance transcript (https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html) has Musk answering friends who ask when they can have an Optimus with 'probably in about a year'. Fakti (https://fakti.bg/en/technozone/1107532-musk-announces-new-timelines-for-robotaxis-optimus-humanoid-and-tesla-chips) instead writes 'Customers will probably be able to get Optimus in about a year'. Both kept; the transcript wording is used for the promise, whose target (2027-12) is derived from 'about a year'. No price, order channel or first delivery date was given, so order_type and price_history are unchanged.",
       "AI5 timing (accessed 2026-12-05): 24/7 Wall St. via Yahoo Finance (https://finance.yahoo.com/technology/ai/articles/musk-says-tesla-ai5-chip-173457562.html) quotes Musk at the 2026-12-03 shareholder meeting: 'our AI5 chip, which hopefully reaches volume production in Q2 next year.' The article adds, as its own paraphrase of the Q3 call, that management expected AI5 in Optimus around April 2027. This is a hedged chip-production date, not evidence that any Optimus unit carries AI5, so the compute value is unchanged.",
       "Record cleanup (2026-12-05): two duplicate promise entries added on 2026-12-04 were removed (a repeated id tesla-optimus-useful-at-scale-2027-q4, and tesla-optimus-available-to-musk-friends-2027, which repeats the 'about a year' statement already tracked as tesla-optimus-obtainable-2027).",
-      "Fremont line status (accessed 2026-12-08), both kept: Yahoo Finance (https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html, 2026-12-07) quotes a Tesla X post saying the line is 'installed & commissioned (1M/year)', while the 2026-12-03 shareholder-meeting entry has Musk saying Tesla is starting to bring up that line. The 2026-12-03 date of the new entry is the date of the linked X post (https://x.com/Tesla/status/2128604987131605373), derived from its post ID. Neither source gives an actual output figure."
+      "Fremont line status (accessed 2026-12-08), both kept: Yahoo Finance (https://finance.yahoo.com/markets/stocks/articles/musk-sees-billions-robots-tesla-204027723.html, 2026-12-07) quotes a Tesla X post saying the line is 'installed & commissioned (1M/year)', while the 2026-12-03 shareholder-meeting entry has Musk saying Tesla is starting to bring up that line. The 2026-12-03 date of the new entry is the date of the linked X post (https://x.com/Tesla/status/2128604987131605373), derived from its post ID. Neither source gives an actual output figure.",
+      "Gen 3 debut (accessed 2027-01-01): Teslarati (https://teslarati.com/tesla-optimus-gen-3-autonomous, 2026-12-31) quotes Tesla's post 'Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.' This is the manufacturer's own claim; the video has not been reviewed segment by segment here, so no capability entry was added. Teslarati also reports an on-screen disclaimer that the robot is not currently available for sale, so order_type stays 'none'. Its line that Musk has targeted external deliveries by late 2027 comes with 'Tesla has not confirmed a firm schedule'; no new promise or delivery event was recorded."
     ],
-    "updated": "2026-12-08",
+    "updated": "2027-01-01",
     "simulation": {
       "review": {
         "status": "not_confirmed",
