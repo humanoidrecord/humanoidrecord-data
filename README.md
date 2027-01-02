@@ -44,7 +44,7 @@ merged.
 ## Citing this data
 
 ```
-Data from humanoidrecord.com, CC BY 4.0. Retrieved 2027-01-01 from
+Data from humanoidrecord.com, CC BY 4.0. Retrieved 2027-01-02 from
 https://github.com/humanoidrecord/humanoidrecord-data
 DOI (all versions): https://doi.org/10.5281/zenodo.22919640
 ```

@@ -133,6 +133,17 @@
         "source_name": "NEURA Robotics, 4NE-1 reservation page",
         "accessed": "2026-09-27",
         "status": "open"
+      },
+      {
+        "id": "neura-4ne1-availability-2027",
+        "claim": "4NE1 available",
+        "target": "2027",
+        "made_on": "2027-01-02",
+        "quote": "4NE1 is expected to be available end of 2027.",
+        "source_url": "https://neura-robotics.com/product/4ne1-reservation/",
+        "source_name": "NEURA Robotics, 4NE-1 reservation page",
+        "accessed": "2027-01-02",
+        "status": "open"
       }
     ],
     "capabilities": [
@@ -163,9 +174,10 @@
       "locomotion left out (2026-09-21): searched the manufacturer's own product/press page and its main launch coverage (The Robot Report / IEEE Spectrum / named outlet where applicable) for a literal quote naming the propulsion (\"bipedal\", \"legs\", \"walks\", \"wheeled base\", etc.); none of the pages fetched in this pass contained a checkable sentence naming it specifically for 4NE-1 -- most pages describe height/DOF/speed without ever stating the locomotion type in words. Left out rather than inferred from photos or category. Revisit with a source that states it directly.",
       "Gen 4 (2026-10-23): neura-robotics.com/products/4ne1/ now presents 4NE1 Gen 4, 'a slimmer body ... 20% lighter than the generation before', 'already running in the [NEURA Gym] and being prepared for series production'. The same page lists payload '10-20' kg, while the payload_kg spec above (100 kg, quote '10-100', accessed 2026-09-20) came from the earlier version of that page; both figures are manufacturer claims for different page versions/generations and the spec is kept unchanged until the generation is clear. Height 180 cm, weight 80 kg and speed 5 km/h are unchanged on the new page. No dated Gen 4 launch or delivery event was recorded because the page gives no date.",
       "Gen 4 date (2026-10-24): diariobitcoin (citing EU-Startups) dates the Gen 4 presentation to the TUM RoboGym opening on 2026-10-22; the earlier note's dateless manufacturer page is consistent with it. Specs on the manufacturer page remain unchanged.",
-      "Conflicting weight (2026-10-27): heise.de (https://heise.de/news/Neura-Robotics-zeigt-leichteren-humanoiden-Roboter-fuer-die-Serienfertigung-11500110.html, 2026-10-26) writes 'Neura spricht von einer Gewichtsreduktion von 20 Prozent im Vergleich zum Vorgänger. Er wiegt nun also nur noch etwa 64 kg bei einer Körpergröße von 1,8 m.' The 64 kg is heise's own arithmetic from the 20% figure; the manufacturer page (specs.weight_kg) still states 80 kg. Both kept; weight_kg unchanged until Neura states a Gen 4 weight directly."
+      "Conflicting weight (2026-10-27): heise.de (https://heise.de/news/Neura-Robotics-zeigt-leichteren-humanoiden-Roboter-fuer-die-Serienfertigung-11500110.html, 2026-10-26) writes 'Neura spricht von einer Gewichtsreduktion von 20 Prozent im Vergleich zum Vorgänger. Er wiegt nun also nur noch etwa 64 kg bei einer Körpergröße von 1,8 m.' The 64 kg is heise's own arithmetic from the 20% figure; the manufacturer page (specs.weight_kg) still states 80 kg. Both kept; weight_kg unchanged until Neura states a Gen 4 weight directly.",
+      "Availability moved (accessed 2027-01-02): the reservation page (https://neura-robotics.com/product/4ne1-reservation/) now says '4NE1 is expected to be available end of 2027.'; it earlier said '4NE1 Gen 3.5 is expected to be available end of 2026.' The new sentence names no generation. The same page's FAQ still says 'As we approach the late 2026 release'. Both kept. made_on for the 2027 promise is the date the change was observed; the page does not date it."
     ],
-    "updated": "2026-10-27",
+    "updated": "2027-01-02",
     "simulation": {
       "review": {
         "status": "not_confirmed",
